@@ -1,0 +1,48 @@
+{
+  "_help": "Edit this file to tune your alerts. Priority 5 = urgent (loud), 4 = high, 3 = normal (quiet).",
+
+  "vendors": [
+    "Microsoft", "Windows", "Exchange", "SharePoint", "Azure", "Entra",
+    "Cisco", "Fortinet", "FortiGate", "FortiOS", "Palo Alto", "PAN-OS", "GlobalProtect",
+    "Ivanti", "Citrix", "NetScaler", "VMware", "ESXi", "vCenter", "Broadcom",
+    "Juniper", "SonicWall", "Check Point", "F5", "BIG-IP",
+    "Apple", "iOS", "macOS", "Chrome", "Google", "Android", "Linux", "OpenSSH",
+    "AWS", "Okta", "CrowdStrike", "Atlassian", "Confluence", "Jenkins", "GitLab", "GitHub",
+    "Oracle", "SAP", "Veeam", "MOVEit", "Progress", "Zoom", "Cloudflare"
+  ],
+
+  "big_news_keywords": [
+    "zero-day", "0-day", "zero day", "actively exploited", "exploited in the wild",
+    "under active exploitation", "emergency directive", "emergency patch", "out-of-band",
+    "ransomware attack", "data breach", "breach", "supply chain attack", "supply-chain attack",
+    "wiper", "botnet", "nation-state", "state-sponsored", "APT", "critical vulnerability",
+    "critical flaw", "remote code execution", "RCE", "unauthenticated", "patch now",
+    "mass exploitation", "outage", "hacked", "leak", "stolen", "extortion", "CISA warns",
+    "KEV", "backdoor", "malware campaign"
+  ],
+
+  "urgent_keywords": [
+    "zero-day", "0-day", "actively exploited", "exploited in the wild", "under active exploitation",
+    "emergency directive", "mass exploitation", "supply chain attack", "supply-chain attack"
+  ],
+
+  "ignore_keywords": [
+    "webinar", "sponsored", "podcast", "funding round", "raises $", "acquires", "acquisition",
+    "appoints", "hires", "weekly recap", "week in review", "deal:", "deals:", "% off"
+  ],
+
+  "nvd_min_score": 9.0,
+  "nvd_only_watched_vendors": true,
+  "nvd_ignore_phrases": ["In the Linux kernel, the following vulnerability has been resolved"],
+  "max_alerts_per_run": 8,
+
+  "rss_feeds": {
+    "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
+    "The Hacker News": "https://feeds.feedburner.com/TheHackersNews",
+    "The Record": "https://therecord.media/feed",
+    "SecurityWeek": "https://www.securityweek.com/feed/",
+    "Krebs on Security": "https://krebsonsecurity.com/feed/",
+    "Dark Reading": "https://www.darkreading.com/rss.xml",
+    "CISA Advisories": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+  }
+}

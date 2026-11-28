@@ -1609,6 +1609,7 @@
   "CVE-2026-116779",
   "CVE-2026-118527",
   "CVE-2026-119977",
+  "CVE-2026-120705",
   "CVE-2026-123039",
   "CVE-2026-123158",
   "CVE-2026-123218",
@@ -1617,6 +1618,7 @@
   "CVE-2026-125350",
   "CVE-2026-12569",
   "CVE-2026-1281",
+  "CVE-2026-129243",
   "CVE-2026-129448",
   "CVE-2026-131914",
   "CVE-2026-132165",
@@ -1630,6 +1632,7 @@
   "CVE-2026-133968",
   "CVE-2026-1340",
   "CVE-2026-134624",
+  "CVE-2026-136716",
   "CVE-2026-15409",
   "CVE-2026-15410",
   "CVE-2026-1603",
@@ -1815,9 +1818,45 @@
     "cyber",
     "set"
    ]
+  },
+  {
+   "at": "2026-11-28T01:22:35.719954+00:00",
+   "tokens": [
+    "actively",
+    "cve-2026-120705",
+    "exploited",
+    "geoserver",
+    "osgeo"
+   ]
+  },
+  {
+   "at": "2026-11-28T01:22:35.719954+00:00",
+   "tokens": [
+    "actively",
+    "core",
+    "cve-2026-136716",
+    "drupal",
+    "exploited"
+   ]
+  },
+  {
+   "at": "2026-11-28T01:22:35.719954+00:00",
+   "tokens": [
+    "boston",
+    "breach",
+    "data",
+    "exposes",
+    "info",
+    "medical",
+    "personal",
+    "scientific"
+   ]
   }
  ],
  "sent": {
+  "kev:CVE-2026-120705": "2026-11-28T01:22:35.719954+00:00",
+  "kev:CVE-2026-129243": "2026-11-28T01:22:35.719954+00:00",
+  "kev:CVE-2026-136716": "2026-11-28T01:22:35.719954+00:00",
   "news:/node/25789": "2026-11-27T17:57:28.507999+00:00",
   "news:/node/25790": "2026-11-27T17:57:28.507999+00:00",
   "news:/node/25791": "2026-11-27T17:57:28.507999+00:00",
@@ -1848,6 +1887,7 @@
   "news:/node/25842": "2026-11-27T17:57:28.507999+00:00",
   "news:/node/25848": "2026-11-27T17:57:28.507999+00:00",
   "news:/node/25859": "2026-11-27T17:57:28.507999+00:00",
+  "news:/node/25863": "2026-11-28T01:22:35.719954+00:00",
   "news:https://krebsonsecurity.com/?p=74435": "2026-11-27T17:57:28.507999+00:00",
   "news:https://krebsonsecurity.com/?p=74474": "2026-11-27T17:57:28.507999+00:00",
   "news:https://krebsonsecurity.com/?p=74480": "2026-11-27T17:57:28.507999+00:00",
@@ -1919,9 +1959,11 @@
   "news:https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/": "2026-11-28T01:22:35.719954+00:00",
   "news:https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/": "2026-11-28T01:22:35.719954+00:00",
   "news:https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/": "2026-11-27T17:57:28.507999+00:00",

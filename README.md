@@ -13,8 +13,29 @@ Push notifications to your phone when something big breaks in security:
 The same story from several outlets only pings you once. Weekly recaps, webinars, funding news and
 sponsored posts are skipped. At most 8 pushes per check; anything beyond that arrives as one summary.
 
-It runs free on GitHub Actions every 5 minutes (GitHub sometimes runs scheduled jobs a few minutes
-late) and sends through [ntfy](https://ntfy.sh), a free push app for iPhone and Android.
+It runs free on GitHub Actions and sends through [ntfy](https://ntfy.sh), a free push app for iPhone
+and Android.
+
+## Fast checks (every 5 minutes)
+
+GitHub's built-in schedule is unreliable for small repos: in practice it ran only every 5 to 10
+hours. So a free outside timer, [cron-job.org](https://cron-job.org), starts the check every 5
+minutes instead. The GitHub schedule stays on as a backup.
+
+1. **Make a GitHub token that can only start this workflow.** GitHub → Settings → Developer settings
+   → Personal access tokens → Fine-grained tokens → Generate new token. Name it `cyber-alerts
+   trigger`, set an expiration (a year is fine), Repository access: *Only select repositories* →
+   `cyber-alerts`. Permissions → Repository → **Actions: Read and write**. Nothing else. Copy the token.
+2. **Create a free cron-job.org account**, then Create cronjob:
+   - URL: `https://api.github.com/repos/juu1es/cyber-alerts/actions/workflows/alerts.yml/dispatches`
+   - Schedule: every 5 minutes
+   - Advanced → Request method: **POST**
+   - Headers: `Authorization: Bearer <your token>`, `Accept: application/vnd.github+json`,
+     `X-GitHub-Api-Version: 2022-11-28`
+   - Request body: `{"ref":"main"}`
+   - Save, then "Test run". A good response is **204**, and a new run appears under Actions.
+
+If the token expires, the timer fails and checks fall back to GitHub's slow schedule; make a new token.
 
 ## Phone setup
 
@@ -34,6 +55,7 @@ Keep it long and random.
 Edit `config.json` on GitHub (pencil icon) and commit:
 
 - `vendors`: the products you care about. Raises priority for news and is required for NVD alerts.
+- `high_value_targets`: government, military and critical infrastructure. A headline naming one is high priority.
 - `big_news_keywords`: what makes a news story worth a push at all.
 - `urgent_keywords`: words in a headline that make it urgent.
 - `ignore_keywords`: headlines to never send.

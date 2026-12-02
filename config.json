@@ -11,6 +11,15 @@
     "Oracle", "SAP", "Veeam", "MOVEit", "Progress", "Zoom", "Cloudflare"
   ],
 
+  "high_value_targets": [
+    "Air Force", "Space Force", "Army", "Navy", "Marine Corps", "National Guard", "Pentagon",
+    "Department of Defense", "DoD", "military", "defense contractor", "intelligence agency",
+    "federal", "government", "White House", "Treasury", "State Department", "DHS", "CISA", "FBI",
+    "NSA", "NASA", "Department of Energy", "nuclear", "Lockheed", "Northrop", "Raytheon", "Boeing",
+    "General Dynamics", "Booz Allen", "Leidos", "SAIC", "power grid", "utility", "water", "pipeline",
+    "hospital", "health system", "airport", "airline", "election", "bank", "stock exchange", "telecom"
+  ],
+
   "big_news_keywords": [
     "zero-day", "0-day", "zero day", "actively exploited", "exploited in the wild",
     "under active exploitation", "emergency directive", "emergency patch", "out-of-band",
@@ -18,7 +27,8 @@
     "wiper", "botnet", "nation-state", "state-sponsored", "APT", "critical vulnerability",
     "critical flaw", "remote code execution", "RCE", "unauthenticated", "patch now",
     "mass exploitation", "outage", "hacked", "leak", "stolen", "extortion", "CISA warns",
-    "KEV", "backdoor", "malware campaign"
+    "KEV", "backdoor", "malware campaign", "cyberattack", "cyber attack",
+    "compromised", "intrusion", "espionage"
   ],
 
   "urgent_keywords": [

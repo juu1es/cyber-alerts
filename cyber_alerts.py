@@ -61,6 +61,7 @@ def word_pattern(words: list[str]) -> re.Pattern:
 
 
 VENDOR_RE = word_pattern(CONFIG["vendors"])
+TARGET_RE = word_pattern(CONFIG["high_value_targets"])
 BIG_RE = word_pattern(CONFIG["big_news_keywords"])
 URGENT_RE = word_pattern(CONFIG["urgent_keywords"])
 IGNORE_RE = word_pattern(CONFIG["ignore_keywords"])
@@ -270,8 +271,11 @@ def check_news(state: dict) -> list[dict]:
                 continue
             urgent = bool(URGENT_RE.search(it["title"]))  # headline must say it, not just the summary
             vendors = vendors_in(it["title"])
-            priority = 5 if urgent else 4 if vendors or is_cisa else 3
-            tags = ["newspaper"] + (["fire"] if urgent else [])
+            # Attacks on government, military and critical infrastructure are big news even
+            # when no watched vendor is named (e.g. "US Air Force cloud platform hacked").
+            target = bool(TARGET_RE.search(it["title"]))
+            priority = 5 if urgent else 4 if vendors or target or is_cisa else 3
+            tags = ["newspaper"] + (["fire"] if urgent else []) + (["classical_building"] if target else [])
             alerts.append({
                 "key": key,
                 "cves": sorted({c.upper() for c in CVE_RE.findall(text)}),

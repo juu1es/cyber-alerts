@@ -79,7 +79,8 @@ def shorten(text: str, limit: int = 280) -> str:
 
 def title_tokens(title: str) -> set[str]:
     words = re.findall(r"[a-z0-9][a-z0-9\-\.]+", title.lower())
-    return {w for w in words if w not in STOPWORDS and len(w) > 2}
+    # Light stemming so "breach"/"breaches" and "confirm"/"confirms" count as the same word.
+    return {re.sub(r"(es|s)$", "", w) if len(w) > 4 else w for w in words if w not in STOPWORDS and len(w) > 2}
 
 
 def similar(a: set[str], b: set[str]) -> bool:

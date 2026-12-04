@@ -1815,103 +1815,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-01T02:53:53.419666+00:00",
-   "tokens": [
-    "actively",
-    "cms",
-    "cve-2026-125160",
-    "exploited",
-    "typo3"
-   ]
-  },
-  {
-   "at": "2026-12-01T02:53:53.419666+00:00",
-   "tokens": [
-    "actively",
-    "cve-2026-61500",
-    "exploited",
-    "file",
-    "hfs",
-    "http",
-    "rejetto",
-    "server"
-   ]
-  },
-  {
-   "at": "2026-12-01T02:53:53.419666+00:00",
-   "tokens": [
-    "android",
-    "apps",
-    "bandwidth-sharing",
-    "botnet",
-    "boxes",
-    "cash",
-    "greedyrat",
-    "hijacked",
-    "legitimate",
-    "turns"
-   ]
-  },
-  {
-   "at": "2026-12-01T02:53:53.419666+00:00",
-   "tokens": [
-    "aws",
-    "breach",
-    "customer",
-    "easydns",
-    "exposes",
-    "hashes",
-    "key",
-    "keys",
-    "mail",
-    "misuse",
-    "password",
-    "reported"
-   ]
-  },
-  {
-   "at": "2026-12-01T02:53:53.419666+00:00",
-   "tokens": [
-    "against",
-    "agentic",
-    "defending",
-    "frameworks",
-    "malicious",
-    "offensive",
-    "use"
-   ]
-  },
-  {
-   "at": "2026-12-01T02:53:53.419666+00:00",
-   "tokens": [
-    "9.9",
-    "critical",
-    "cve-2026-70193",
-    "microsoft",
-    "sharepoint"
-   ]
-  },
-  {
-   "at": "2026-12-01T02:53:53.419666+00:00",
-   "tokens": [
-    "9.8",
-    "critical",
-    "cve-2026-123903",
-    "vcenter",
-    "vmware"
-   ]
-  },
-  {
-   "at": "2026-12-01T02:53:53.419666+00:00",
-   "tokens": [
-    "9.3",
-    "critical",
-    "cve-2026-123912",
-    "esxi",
-    "vmware"
-   ]
-  },
-  {
    "at": "2026-12-01T20:37:57.540963+00:00",
    "tokens": [
     "18-year-old",
@@ -2250,6 +2153,85 @@
     "take",
     "without"
    ]
+  },
+  {
+   "at": "2026-12-04T09:48:16.646790+00:00",
+   "tokens": [
+    "9.3",
+    "critical",
+    "cve-2026-105479",
+    "linux",
+    "veeam"
+   ]
+  },
+  {
+   "at": "2026-12-04T09:48:16.646790+00:00",
+   "tokens": [
+    "9.5",
+    "critical",
+    "cve-2026-108144",
+    "veeam",
+    "window"
+   ]
+  },
+  {
+   "at": "2026-12-04T09:48:16.646790+00:00",
+   "tokens": [
+    "9.4",
+    "critical",
+    "cve-2026-87904",
+    "veeam"
+   ]
+  },
+  {
+   "at": "2026-12-04T09:48:16.646790+00:00",
+   "tokens": [
+    "9.6",
+    "critical",
+    "cve-2026-118743",
+    "microsoft"
+   ]
+  },
+  {
+   "at": "2026-12-04T09:48:16.646790+00:00",
+   "tokens": [
+    "10.0",
+    "azure",
+    "critical",
+    "cve-2026-133300",
+    "sap"
+   ]
+  },
+  {
+   "at": "2026-12-04T09:48:16.646790+00:00",
+   "tokens": [
+    "9.8",
+    "azure",
+    "critical",
+    "cve-2026-139934"
+   ]
+  },
+  {
+   "at": "2026-12-04T09:48:16.646790+00:00",
+   "tokens": [
+    "acroni",
+    "backup",
+    "exploit",
+    "hacker",
+    "vulnerability",
+    "wild"
+   ]
+  },
+  {
+   "at": "2026-12-04T09:48:16.646790+00:00",
+   "tokens": [
+    "ai-powered",
+    "american",
+    "association",
+    "bar",
+    "battl",
+    "cyberattack"
+   ]
   }
  ],
  "sent": {
@@ -2296,6 +2278,7 @@
   "news:/node/25868": "2026-12-01T20:37:57.540963+00:00",
   "news:/node/25869": "2026-12-01T20:37:57.540963+00:00",
   "news:/node/25870": "2026-12-01T20:37:57.540963+00:00",
+  "news:/node/25878": "2026-12-04T09:48:16.646790+00:00",
   "news:https://krebsonsecurity.com/?p=74306": "2026-12-02T16:27:02.034818+00:00",
   "news:https://krebsonsecurity.com/?p=74435": "2026-11-27T17:57:28.507999+00:00",
   "news:https://krebsonsecurity.com/?p=74474": "2026-11-27T17:57:28.507999+00:00",
@@ -2371,6 +2354,7 @@
   "news:https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html": "2026-12-04T09:48:16.646790+00:00",
   "news:https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": "2026-12-03T18:26:21.784610+00:00",
@@ -2383,6 +2367,7 @@
   "news:https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": "2026-12-04T09:48:16.646790+00:00",
   "news:https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": "2026-12-02T16:27:02.034818+00:00",
@@ -2392,9 +2377,12 @@
   "news:https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": "2026-12-02T16:27:02.034818+00:00",
   "news:https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html": "2026-12-02T16:27:02.034818+00:00",
+  "news:https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": "2026-12-04T09:48:16.646790+00:00",
   "news:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": "2026-12-03T18:26:21.784610+00:00",
+  "news:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": "2026-12-04T09:48:16.646790+00:00",
+  "news:https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": "2026-12-04T09:48:16.646790+00:00",
   "news:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://therecord.media/accenture-foxconn-ransomware-cyber": "2026-12-02T22:22:57.022065+00:00",
@@ -2403,6 +2391,7 @@
   "news:https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs": "2026-12-01T20:37:57.540963+00:00",
   "news:https://therecord.media/cyberattack-college-board-ai": "2026-12-01T02:53:53.419666+00:00",
   "news:https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://therecord.media/ec-says-meta-likely-broke-law-scam-ads": "2026-12-04T09:48:16.646790+00:00",
   "news:https://therecord.media/flock-safety-cameras-layoffs": "2026-12-02T22:22:57.022065+00:00",
   "news:https://therecord.media/france-afp-hit-by-cyberattack": "2026-11-27T17:57:28.507999+00:00",
   "news:https://therecord.media/france-cyberattack-bred-breach": "2026-12-03T18:26:21.784610+00:00",
@@ -2433,10 +2422,12 @@
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/": "2026-12-03T18:26:21.784610+00:00",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/": "2026-12-02T22:22:57.022065+00:00",
   "news:https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/": "2026-12-01T02:53:53.419666+00:00",
   "news:https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/": "2026-12-02T22:22:57.022065+00:00",
   "news:https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/": "2026-12-01T02:53:53.419666+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/": "2026-12-01T20:37:57.540963+00:00",
   "news:https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": "2026-12-02T22:22:57.022065+00:00",
   "news:https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": "2026-12-01T20:37:57.540963+00:00",
@@ -2444,11 +2435,15 @@
   "news:https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/": "2026-12-01T20:37:57.540963+00:00",
   "news:https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": "2026-11-28T22:56:41.145275+00:00",
   "news:https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/": "2026-11-30T12:21:56.527794+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/": "2026-12-04T09:48:16.646790+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/": "2026-12-03T18:26:21.784610+00:00",
   "news:https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": "2026-12-02T16:27:02.034818+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/": "2026-11-30T12:21:56.527794+00:00",
   "news:https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/": "2026-12-02T16:27:02.034818+00:00",
   "news:https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/": "2026-12-02T22:22:57.022065+00:00",
   "news:https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": "2026-12-01T02:53:53.419666+00:00",
@@ -2482,6 +2477,7 @@
   "news:https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": "2026-11-29T20:57:42.374381+00:00",
   "news:https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/": "2026-12-02T16:27:02.034818+00:00",
   "news:https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": "2026-12-01T20:37:57.540963+00:00",
   "news:https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/": "2026-12-03T18:26:21.784610+00:00",
@@ -2514,6 +2510,7 @@
   "news:https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool": "2026-12-02T16:27:02.034818+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/attackers-binance-breach-targeted-weakness-missing-controls": "2026-11-27T17:57:28.507999+00:00",
@@ -2525,12 +2522,15 @@
   "news:https://www.darkreading.com/cybersecurity-operations/japan-emergency-funding-cybersecurity-ai-assisted-breaches": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/security-words-matter": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/test-takers-ai-exam-security-catch-up": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/why-holiday-security-cant-wait-black-friday": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/data-privacy/extortion-luna-moth-law-firms-second-time": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs": "2026-12-01T02:53:53.419666+00:00",
   "news:https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai": "2026-11-27T17:57:28.507999+00:00",
@@ -2595,17 +2595,25 @@
   "news:https://www.securityweek.com/?p=51192": "2026-12-03T18:26:21.784610+00:00",
   "news:https://www.securityweek.com/?p=51194": "2026-12-03T18:26:21.784610+00:00",
   "news:https://www.securityweek.com/?p=51197": "2026-12-03T18:26:21.784610+00:00",
+  "news:https://www.securityweek.com/?p=51200": "2026-12-04T09:48:16.646790+00:00",
+  "news:https://www.securityweek.com/?p=51203": "2026-12-04T09:48:16.646790+00:00",
   "nvd:CVE-2026-100051": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-100100": "2026-12-01T20:37:57.540963+00:00",
+  "nvd:CVE-2026-105479": "2026-12-04T09:48:16.646790+00:00",
   "nvd:CVE-2026-106125": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-106169": "2026-11-27T17:57:28.507999+00:00",
+  "nvd:CVE-2026-107668": "2026-12-04T09:48:16.646790+00:00",
+  "nvd:CVE-2026-107670": "2026-12-04T09:48:16.646790+00:00",
   "nvd:CVE-2026-108044": "2026-12-01T20:37:57.540963+00:00",
+  "nvd:CVE-2026-108144": "2026-12-04T09:48:16.646790+00:00",
+  "nvd:CVE-2026-108145": "2026-12-04T09:48:16.646790+00:00",
   "nvd:CVE-2026-110739": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-112732": "2026-12-03T18:26:21.784610+00:00",
   "nvd:CVE-2026-115407": "2026-12-02T22:22:57.022065+00:00",
   "nvd:CVE-2026-115867": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-118285": "2026-12-03T18:26:21.784610+00:00",
   "nvd:CVE-2026-118286": "2026-12-03T18:26:21.784610+00:00",
+  "nvd:CVE-2026-118743": "2026-12-04T09:48:16.646790+00:00",
   "nvd:CVE-2026-123903": "2026-12-01T02:53:53.419666+00:00",
   "nvd:CVE-2026-123912": "2026-12-01T02:53:53.419666+00:00",
   "nvd:CVE-2026-124284": "2026-11-27T17:57:28.507999+00:00",
@@ -2615,6 +2623,7 @@
   "nvd:CVE-2026-128797": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-128798": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-132165": "2026-11-27T17:57:28.507999+00:00",
+  "nvd:CVE-2026-133300": "2026-12-04T09:48:16.646790+00:00",
   "nvd:CVE-2026-133303": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-133323": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-133469": "2026-11-27T17:57:28.507999+00:00",
@@ -2652,6 +2661,10 @@
   "nvd:CVE-2026-139121": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-139281": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-139768": "2026-12-01T20:37:57.540963+00:00",
+  "nvd:CVE-2026-139934": "2026-12-04T09:48:16.646790+00:00",
+  "nvd:CVE-2026-143152": "2026-12-04T09:48:16.646790+00:00",
+  "nvd:CVE-2026-143156": "2026-12-04T09:48:16.646790+00:00",
+  "nvd:CVE-2026-143211": "2026-12-04T09:48:16.646790+00:00",
   "nvd:CVE-2026-59103": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-69899": "2026-12-03T18:26:21.784610+00:00",
   "nvd:CVE-2026-70193": "2026-12-01T02:53:53.419666+00:00",
@@ -2659,6 +2672,9 @@
   "nvd:CVE-2026-77230": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-85258": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-85259": "2026-12-02T16:27:02.034818+00:00",
+  "nvd:CVE-2026-87904": "2026-12-04T09:48:16.646790+00:00",
+  "nvd:CVE-2026-93025": "2026-12-04T09:48:16.646790+00:00",
+  "nvd:CVE-2026-93027": "2026-12-04T09:48:16.646790+00:00",
   "nvd:CVE-2026-99362": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-99679": "2026-11-30T12:21:56.527794+00:00",
   "nvd:CVE-2026-99858": "2026-12-01T20:37:57.540963+00:00",

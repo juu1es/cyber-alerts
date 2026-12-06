@@ -1818,81 +1818,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-02T22:22:57.022065+00:00",
-   "tokens": [
-    "breach",
-    "customer",
-    "data",
-    "isp",
-    "linux",
-    "pentest",
-    "servers",
-    "steal",
-    "tool",
-    "used"
-   ]
-  },
-  {
-   "at": "2026-12-02T22:22:57.022065+00:00",
-   "tokens": [
-    "allow",
-    "android",
-    "decoder",
-    "fixes",
-    "flaws",
-    "google",
-    "ims",
-    "interaction",
-    "rce",
-    "user",
-    "video",
-    "without"
-   ]
-  },
-  {
-   "at": "2026-12-02T22:22:57.022065+00:00",
-   "tokens": [
-    "9.1",
-    "critical",
-    "cve-2026-115407",
-    "github"
-   ]
-  },
-  {
-   "at": "2026-12-02T22:22:57.022065+00:00",
-   "tokens": [
-    "9.9",
-    "critical",
-    "cve-2026-136835",
-    "jenkins"
-   ]
-  },
-  {
-   "at": "2026-12-02T22:22:57.022065+00:00",
-   "tokens": [
-    "breach",
-    "confirms",
-    "demand",
-    "foxconn",
-    "hackers",
-    "million",
-    "security"
-   ]
-  },
-  {
-   "at": "2026-12-02T22:22:57.022065+00:00",
-   "tokens": [
-    "accenture",
-    "attacks",
-    "breaches",
-    "claim",
-    "confirm",
-    "foxconn",
-    "groups",
-    "ransomware"
-   ]
-  },
-  {
    "at": "2026-12-03T18:26:21.784610+00:00",
    "tokens": [
     "acroni",
@@ -2196,6 +2121,17 @@
     "shell",
     "using"
    ]
+  },
+  {
+   "at": "2026-12-06T00:23:53.392274+00:00",
+   "tokens": [
+    "breach",
+    "customer",
+    "disclos",
+    "impacting",
+    "mixpanel",
+    "security"
+   ]
   }
  ],
  "sent": {
@@ -2356,6 +2292,7 @@
   "news:https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html": "2026-12-02T16:27:02.034818+00:00",
   "news:https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": "2026-12-04T09:48:16.646790+00:00",
   "news:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": "2026-12-03T18:26:21.784610+00:00",
+  "news:https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": "2026-12-06T00:23:53.392274+00:00",
   "news:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": "2026-12-05T18:20:46.442660+00:00",
@@ -2413,6 +2350,7 @@
   "news:https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/": "2026-12-01T02:53:53.419666+00:00",
   "news:https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/": "2026-12-06T00:23:53.392274+00:00",
   "news:https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": "2026-12-02T22:22:57.022065+00:00",
   "news:https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": "2026-12-01T20:37:57.540963+00:00",
   "news:https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/": "2026-12-01T20:37:57.540963+00:00",
@@ -2446,6 +2384,7 @@
   "news:https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": "2026-12-01T20:37:57.540963+00:00",
   "news:https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": "2026-12-04T18:30:01.012506+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": "2026-12-06T00:23:53.392274+00:00",
   "news:https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/": "2026-11-29T20:57:42.374381+00:00",
   "news:https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/": "2026-11-28T01:22:35.719954+00:00",
   "news:https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/": "2026-11-27T17:57:28.507999+00:00",
@@ -2486,6 +2425,7 @@
   "news:https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years": "2026-11-28T22:56:41.145275+00:00",
   "news:https://www.darkreading.com/cyber-risk/bot-world-just-living": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks": "2026-12-02T16:27:02.034818+00:00",
+  "news:https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity": "2026-12-06T00:23:53.392274+00:00",
   "news:https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats": "2026-12-03T18:26:21.784610+00:00",
   "news:https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyber-risk/nist-finalizes-post-quantum-cryptography-guidance-gao-offers-a-reality-check": "2026-11-27T17:57:28.507999+00:00",
@@ -2493,6 +2433,7 @@
   "news:https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation": "2026-12-06T00:23:53.392274+00:00",
   "news:https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes": "2026-11-27T17:57:28.507999+00:00",
@@ -2602,6 +2543,7 @@
   "news:https://www.securityweek.com/?p=51211": "2026-12-04T18:30:01.012506+00:00",
   "news:https://www.securityweek.com/?p=51216": "2026-12-04T18:30:01.012506+00:00",
   "news:https://www.securityweek.com/?p=51234": "2026-12-04T18:30:01.012506+00:00",
+  "news:https://www.securityweek.com/?p=51238": "2026-12-06T00:23:53.392274+00:00",
   "nvd:CVE-2026-100051": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-100100": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-105479": "2026-12-04T09:48:16.646790+00:00",

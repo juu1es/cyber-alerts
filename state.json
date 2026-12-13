@@ -1830,90 +1830,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-10T05:20:30.806297+00:00",
-   "tokens": [
-    "actively",
-    "cve-2026-23871",
-    "exploited",
-    "meta",
-    "platform",
-    "whatsapp"
-   ]
-  },
-  {
-   "at": "2026-12-10T05:20:30.806297+00:00",
-   "tokens": [
-    "actively",
-    "cve-2026-52910",
-    "exploited",
-    "kernel",
-    "linux"
-   ]
-  },
-  {
-   "at": "2026-12-10T05:20:30.806297+00:00",
-   "tokens": [
-    "actively",
-    "cve-2026-142748",
-    "exploited",
-    "framework",
-    "microsoft",
-    "net"
-   ]
-  },
-  {
-   "at": "2026-12-10T05:20:30.806297+00:00",
-   "tokens": [
-    "actively",
-    "apm",
-    "big-ip",
-    "cve-2026-145717",
-    "exploited"
-   ]
-  },
-  {
-   "at": "2026-12-10T05:20:30.806297+00:00",
-   "tokens": [
-    "actively",
-    "cve-2026-144435",
-    "exploited",
-    "guardrail",
-    "red",
-    "team"
-   ]
-  },
-  {
-   "at": "2026-12-10T05:20:30.806297+00:00",
-   "tokens": [
-    "actively",
-    "cisco",
-    "cve-2026-131530",
-    "email",
-    "exploited",
-    "gateway",
-    "secure"
-   ]
-  },
-  {
-   "at": "2026-12-10T05:20:30.806297+00:00",
-   "tokens": [
-    "9.6",
-    "chrome",
-    "critical",
-    "cve-2026-141685",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-12-10T05:20:30.806297+00:00",
-   "tokens": [
-    "9.3",
-    "critical",
-    "cve-2026-149029",
-    "window"
-   ]
-  },
-  {
    "at": "2026-12-10T21:09:52.925068+00:00",
    "tokens": [
     "actively",
@@ -2228,6 +2144,22 @@
     "player",
     "real-world"
    ]
+  },
+  {
+   "at": "2026-12-13T08:10:57.575700+00:00",
+   "tokens": [
+    "200",
+    "campaign",
+    "china-linked",
+    "flood",
+    "hacker",
+    "lur",
+    "nepal-tibet",
+    "phishing",
+    "sliver",
+    "targeting",
+    "use"
+   ]
   }
  ],
  "sent": {
@@ -2399,6 +2331,7 @@
   "news:https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": "2026-12-04T18:30:01.012506+00:00",
   "news:https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": "2026-12-10T21:09:52.925068+00:00",
+  "news:https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": "2026-12-13T08:10:57.575700+00:00",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": "2026-12-05T09:24:00.751064+00:00",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": "2026-12-08T16:29:58.020788+00:00",
   "news:https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html": "2026-12-11T10:56:10.337846+00:00",

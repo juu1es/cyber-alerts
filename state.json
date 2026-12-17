@@ -2438,6 +2438,59 @@
     "x300",
     "zlt"
    ]
+  },
+  {
+   "at": "2026-12-17T23:51:07.295039+00:00",
+   "tokens": [
+    "air",
+    "chinese",
+    "code",
+    "force",
+    "found",
+    "missed",
+    "one",
+    "platform"
+   ]
+  },
+  {
+   "at": "2026-12-17T23:51:07.295039+00:00",
+   "tokens": [
+    "9.8",
+    "critical",
+    "cve-2026-149288",
+    "linux"
+   ]
+  },
+  {
+   "at": "2026-12-17T23:51:07.295039+00:00",
+   "tokens": [
+    "9.3",
+    "critical",
+    "cve-2026-122186",
+    "microsoft"
+   ]
+  },
+  {
+   "at": "2026-12-17T23:51:07.295039+00:00",
+   "tokens": [
+    "9.8",
+    "critical",
+    "cve-2026-125148",
+    "microsoft"
+   ]
+  },
+  {
+   "at": "2026-12-17T23:51:07.295039+00:00",
+   "tokens": [
+    "14m",
+    "abbott",
+    "breach",
+    "clas",
+    "data",
+    "device",
+    "recall",
+    "suffer"
+   ]
   }
  ],
  "sent": {
@@ -2582,6 +2635,7 @@
   "news:/node/25980": "2026-12-17T20:31:10.919845+00:00",
   "news:/node/25981": "2026-12-17T20:31:10.919845+00:00",
   "news:/node/25982": "2026-12-17T20:31:10.919845+00:00",
+  "news:/node/25986": "2026-12-17T23:51:07.295039+00:00",
   "news:https://krebsonsecurity.com/?p=74306": "2026-12-02T16:27:02.034818+00:00",
   "news:https://krebsonsecurity.com/?p=74435": "2026-11-27T17:57:28.507999+00:00",
   "news:https://krebsonsecurity.com/?p=74474": "2026-11-27T17:57:28.507999+00:00",
@@ -2695,6 +2749,7 @@
   "news:https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html": "2026-12-10T21:09:52.925068+00:00",
   "news:https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": "2026-12-09T14:47:42.401328+00:00",
+  "news:https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": "2026-12-17T23:51:07.295039+00:00",
   "news:https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": "2026-12-17T09:28:05.652114+00:00",
@@ -3100,6 +3155,7 @@
   "news:https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell": "2026-12-01T02:53:53.419666+00:00",
   "news:https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos": "2026-12-01T02:53:53.419666+00:00",
+  "news:https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one": "2026-12-17T23:51:07.295039+00:00",
   "news:https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent": "2026-12-04T18:30:01.012506+00:00",
   "news:https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026": "2026-12-01T02:53:53.419666+00:00",
   "news:https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents": "2026-12-01T20:37:57.540963+00:00",
@@ -3120,6 +3176,7 @@
   "news:https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation": "2026-12-06T00:23:53.392274+00:00",
   "news:https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall": "2026-12-17T23:51:07.295039+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa": "2026-12-02T16:27:02.034818+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day": "2026-11-27T17:57:28.507999+00:00",
@@ -3368,6 +3425,7 @@
   "nvd:CVE-2026-120166": "2026-12-08T04:56:04.561624+00:00",
   "nvd:CVE-2026-120171": "2026-12-08T04:56:04.561624+00:00",
   "nvd:CVE-2026-120172": "2026-12-08T04:56:04.561624+00:00",
+  "nvd:CVE-2026-122186": "2026-12-17T23:51:07.295039+00:00",
   "nvd:CVE-2026-122851": "2026-12-09T02:05:36.313396+00:00",
   "nvd:CVE-2026-123004": "2026-12-11T10:56:10.337846+00:00",
   "nvd:CVE-2026-123903": "2026-12-01T02:53:53.419666+00:00",
@@ -3375,6 +3433,7 @@
   "nvd:CVE-2026-124048": "2026-12-08T04:56:04.561624+00:00",
   "nvd:CVE-2026-124284": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-124981": "2026-11-27T17:57:28.507999+00:00",
+  "nvd:CVE-2026-125148": "2026-12-17T23:51:07.295039+00:00",
   "nvd:CVE-2026-125570": "2026-12-09T02:05:36.313396+00:00",
   "nvd:CVE-2026-126124": "2026-12-08T16:29:58.020788+00:00",
   "nvd:CVE-2026-126260": "2026-12-08T16:29:58.020788+00:00",
@@ -3604,6 +3663,7 @@
   "nvd:CVE-2026-149136": "2026-12-10T05:20:30.806297+00:00",
   "nvd:CVE-2026-149137": "2026-12-10T05:20:30.806297+00:00",
   "nvd:CVE-2026-149138": "2026-12-10T05:20:30.806297+00:00",
+  "nvd:CVE-2026-149288": "2026-12-17T23:51:07.295039+00:00",
   "nvd:CVE-2026-149556": "2026-12-17T20:31:10.919845+00:00",
   "nvd:CVE-2026-149557": "2026-12-17T20:31:10.919845+00:00",
   "nvd:CVE-2026-149558": "2026-12-17T20:31:10.919845+00:00",

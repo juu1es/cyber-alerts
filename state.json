@@ -2283,6 +2283,17 @@
     "exploited",
     "grafana"
    ]
+  },
+  {
+   "at": "2026-12-17T02:54:33.372735+00:00",
+   "tokens": [
+    "confirm",
+    "cyberattack",
+    "department",
+    "hacking",
+    "justice",
+    "wave"
+   ]
   }
  ],
  "sent": {
@@ -2876,6 +2887,7 @@
   "news:https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": "2026-12-12T04:04:50.326346+00:00",
   "news:https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": "2026-12-17T02:54:33.372735+00:00",
   "news:https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": "2026-12-04T18:30:01.012506+00:00",
   "news:https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/": "2026-12-16T15:41:09.263336+00:00",
   "news:https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": "2026-11-29T20:57:42.374381+00:00",

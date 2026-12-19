@@ -2556,6 +2556,20 @@
     "threatening",
     "two"
    ]
+  },
+  {
+   "at": "2026-12-19T15:32:23.026009+00:00",
+   "tokens": [
+    "2.24",
+    "2003",
+    "account",
+    "back",
+    "breach",
+    "dating",
+    "impact",
+    "konami",
+    "million"
+   ]
   }
  ],
  "sent": {
@@ -3148,6 +3162,7 @@
   "news:https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/": "2026-12-17T16:00:11.697712+00:00",
   "news:https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": "2026-12-01T02:53:53.419666+00:00",
   "news:https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": "2026-12-17T20:31:10.919845+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/": "2026-12-19T15:32:23.026009+00:00",
   "news:https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/": "2026-12-12T04:04:50.326346+00:00",
   "news:https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": "2026-12-05T18:20:46.442660+00:00",
   "news:https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/": "2026-12-01T02:53:53.419666+00:00",
@@ -3175,6 +3190,7 @@
   "news:https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": "2026-12-01T02:53:53.419666+00:00",
   "news:https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/": "2026-12-09T14:47:42.401328+00:00",
   "news:https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": "2026-12-19T15:32:23.026009+00:00",
   "news:https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/": "2026-12-08T04:56:04.561624+00:00",
   "news:https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": "2026-12-06T23:15:44.388840+00:00",
   "news:https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/": "2026-12-16T22:48:07.302626+00:00",
@@ -3521,6 +3537,8 @@
   "news:https://www.securityweek.com/?p=51585": "2026-12-18T16:13:54.174676+00:00",
   "news:https://www.securityweek.com/?p=51587": "2026-12-18T16:13:54.174676+00:00",
   "news:https://www.securityweek.com/?p=51589": "2026-12-18T16:13:54.174676+00:00",
+  "news:https://www.securityweek.com/?p=51596": "2026-12-19T15:32:23.026009+00:00",
+  "news:https://www.securityweek.com/?p=51598": "2026-12-19T15:32:23.026009+00:00",
   "nvd:CVE-2026-100051": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-100100": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-105479": "2026-12-04T09:48:16.646790+00:00",

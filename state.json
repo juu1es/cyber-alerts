@@ -1865,109 +1865,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-16T15:41:09.263336+00:00",
-   "tokens": [
-    "cisa",
-    "exploited",
-    "flaw",
-    "immediate",
-    "onlyoffice",
-    "patching",
-    "urg",
-    "zero-day"
-   ]
-  },
-  {
-   "at": "2026-12-16T15:41:09.263336+00:00",
-   "tokens": [
-    "code",
-    "crafted",
-    "critical",
-    "enable",
-    "execution",
-    "exiftool",
-    "flaw",
-    "gitlab",
-    "imag",
-    "patch"
-   ]
-  },
-  {
-   "at": "2026-12-16T15:41:09.263336+00:00",
-   "tokens": [
-    "company",
-    "cyberattack",
-    "destructive",
-    "hacker",
-    "israeli",
-    "military",
-    "target",
-    "ties"
-   ]
-  },
-  {
-   "at": "2026-12-16T15:41:09.263336+00:00",
-   "tokens": [
-    "attack",
-    "exploited",
-    "max-severity",
-    "netweaver",
-    "sap",
-    "vulnerability"
-   ]
-  },
-  {
-   "at": "2026-12-16T15:41:09.263336+00:00",
-   "tokens": [
-    "9.6",
-    "chrome",
-    "critical",
-    "cve-2026-153100",
-    "google"
-   ]
-  },
-  {
-   "at": "2026-12-16T15:41:09.263336+00:00",
-   "tokens": [
-    "benefit",
-    "breach",
-    "disclos",
-    "giant",
-    "group",
-    "insurance",
-    "metlife",
-    "portal"
-   ]
-  },
-  {
-   "at": "2026-12-16T15:41:09.263336+00:00",
-   "tokens": [
-    "data",
-    "defense-linked",
-    "destroy",
-    "disk",
-    "firm",
-    "israeli",
-    "randreaper",
-    "target",
-    "uefi",
-    "wiper"
-   ]
-  },
-  {
-   "at": "2026-12-16T15:41:09.263336+00:00",
-   "tokens": [
-    "blam",
-    "cyberattack",
-    "czech",
-    "failur",
-    "interior",
-    "ministry",
-    "security",
-    "year"
-   ]
-  },
-  {
    "at": "2026-12-16T22:48:07.302626+00:00",
    "tokens": [
     "actively",
@@ -3151,6 +3048,7 @@
   "news:https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/": "2026-12-09T02:05:36.313396+00:00",
   "news:https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": "2026-12-11T10:56:10.337846+00:00",
   "news:https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": "2026-12-19T19:16:30.314955+00:00",
   "news:https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/": "2026-12-04T09:48:16.646790+00:00",
   "news:https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/": "2026-12-06T23:15:44.388840+00:00",
   "news:https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/": "2026-12-02T16:27:02.034818+00:00",

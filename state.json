@@ -1865,96 +1865,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-16T04:47:15.577998+00:00",
-   "tokens": [
-    "actively",
-    "cve-2026-142119",
-    "exploited",
-    "onlyoffice",
-    "workspace"
-   ]
-  },
-  {
-   "at": "2026-12-16T04:47:15.577998+00:00",
-   "tokens": [
-    "actively",
-    "broadcom",
-    "cve-2026-123903",
-    "exploited",
-    "server",
-    "vcenter",
-    "vmware"
-   ]
-  },
-  {
-   "at": "2026-12-16T04:47:15.577998+00:00",
-   "tokens": [
-    "action",
-    "attack",
-    "bex",
-    "chain",
-    "dump",
-    "github",
-    "logs",
-    "production",
-    "public",
-    "secret",
-    "supply"
-   ]
-  },
-  {
-   "at": "2026-12-16T04:47:15.577998+00:00",
-   "tokens": [
-    "27.3",
-    "address",
-    "apple",
-    "back",
-    "bring",
-    "bug",
-    "exposing",
-    "icloud",
-    "ios",
-    "private",
-    "real",
-    "relay"
-   ]
-  },
-  {
-   "at": "2026-12-16T04:47:15.577998+00:00",
-   "tokens": [
-    "347",
-    "among",
-    "apple",
-    "chrome",
-    "exploited",
-    "fixed",
-    "vulnerability"
-   ]
-  },
-  {
-   "at": "2026-12-16T04:47:15.577998+00:00",
-   "tokens": [
-    "polarion",
-    "siemen"
-   ]
-  },
-  {
-   "at": "2026-12-16T04:47:15.577998+00:00",
-   "tokens": [
-    "como",
-    "siemen"
-   ]
-  },
-  {
-   "at": "2026-12-16T04:47:15.577998+00:00",
-   "tokens": [
-    "codemeter",
-    "runtime",
-    "siemen",
-    "wibu"
-   ]
-  },
-  {
    "at": "2026-12-16T15:41:09.263336+00:00",
    "tokens": [
     "cisa",
@@ -2614,6 +2524,38 @@
     "patient",
     "quest"
    ]
+  },
+  {
+   "at": "2026-12-19T10:20:41.463563+00:00",
+   "tokens": [
+    "critical",
+    "find",
+    "flaw",
+    "google",
+    "kernel",
+    "linux",
+    "multipath",
+    "tcp",
+    "trigger",
+    "way",
+    "without"
+   ]
+  },
+  {
+   "at": "2026-12-19T10:20:41.463563+00:00",
+   "tokens": [
+    "acroni",
+    "backup",
+    "exploit",
+    "flaw",
+    "hacker",
+    "hosting",
+    "linux",
+    "plugin",
+    "server",
+    "threatening",
+    "two"
+   ]
   }
  ],
  "sent": {
@@ -2896,6 +2838,7 @@
   "news:https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": "2026-12-10T21:09:52.925068+00:00",
   "news:https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html": "2026-12-05T18:20:46.442660+00:00",
+  "news:https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html": "2026-12-19T10:20:41.463563+00:00",
   "news:https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html": "2026-12-16T04:47:15.577998+00:00",
   "news:https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html": "2026-12-09T02:05:36.313396+00:00",
   "news:https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html": "2026-12-02T16:27:02.034818+00:00",
@@ -2908,6 +2851,7 @@
   "news:https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html": "2026-12-17T16:00:11.697712+00:00",
   "news:https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html": "2026-12-04T18:30:01.012506+00:00",
+  "news:https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": "2026-12-19T10:20:41.463563+00:00",
   "news:https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": "2026-12-02T22:22:57.022065+00:00",
   "news:https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html": "2026-12-08T16:29:58.020788+00:00",
   "news:https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": "2026-12-01T20:37:57.540963+00:00",
@@ -2924,6 +2868,7 @@
   "news:https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": "2026-12-16T15:41:09.263336+00:00",
   "news:https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": "2026-12-18T20:37:21.409674+00:00",
   "news:https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html": "2026-12-19T10:20:41.463563+00:00",
   "news:https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": "2026-12-18T10:06:09.808950+00:00",
   "news:https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html": "2026-12-09T14:47:42.401328+00:00",

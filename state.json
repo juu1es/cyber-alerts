@@ -1865,70 +1865,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-17T09:28:05.652114+00:00",
-   "tokens": [
-    "actively",
-    "api",
-    "critical",
-    "data",
-    "drupal",
-    "exploited",
-    "expose",
-    "flaw",
-    "json",
-    "restricted",
-    "warn"
-   ]
-  },
-  {
-   "at": "2026-12-17T09:28:05.652114+00:00",
-   "tokens": [
-    "barracuda",
-    "critical",
-    "email",
-    "erase",
-    "exploit",
-    "flaw",
-    "gateway",
-    "hacker",
-    "hijack",
-    "logs",
-    "security"
-   ]
-  },
-  {
-   "at": "2026-12-17T09:28:05.652114+00:00",
-   "tokens": [
-    "credential",
-    "group",
-    "gulf",
-    "hack-for-hire",
-    "phishing",
-    "sector",
-    "strategic",
-    "suspected",
-    "target",
-    "targeted"
-   ]
-  },
-  {
-   "at": "2026-12-17T09:28:05.652114+00:00",
-   "tokens": [
-    "ai-assisted",
-    "alert",
-    "attack",
-    "breach",
-    "department",
-    "emergency",
-    "hacker",
-    "justice",
-    "system",
-    "tool",
-    "u.s.",
-    "using"
-   ]
-  },
-  {
    "at": "2026-12-17T16:00:11.697712+00:00",
    "tokens": [
     "9.1",
@@ -3343,6 +3279,7 @@
   "news:https://www.securityweek.com/?p=51589": "2026-12-18T16:13:54.174676+00:00",
   "news:https://www.securityweek.com/?p=51596": "2026-12-19T15:32:23.026009+00:00",
   "news:https://www.securityweek.com/?p=51598": "2026-12-19T15:32:23.026009+00:00",
+  "news:https://www.securityweek.com/?p=51600": "2026-12-20T12:54:05.629765+00:00",
   "nvd:CVE-2026-100051": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-100100": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-105479": "2026-12-04T09:48:16.646790+00:00",

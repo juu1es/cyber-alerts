@@ -1865,75 +1865,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-17T16:00:11.697712+00:00",
-   "tokens": [
-    "9.1",
-    "aws",
-    "critical",
-    "cve-2026-154998"
-   ]
-  },
-  {
-   "at": "2026-12-17T16:00:11.697712+00:00",
-   "tokens": [
-    "exploitation",
-    "nemesii",
-    "ransomware",
-    "reconnaissance"
-   ]
-  },
-  {
-   "at": "2026-12-17T16:00:11.697712+00:00",
-   "tokens": [
-    "500",
-    "agent",
-    "chain",
-    "download",
-    "experiment",
-    "firm",
-    "fortune",
-    "packag",
-    "researcher-planted",
-    "supply"
-   ]
-  },
-  {
-   "at": "2026-12-17T16:00:11.697712+00:00",
-   "tokens": [
-    "attack",
-    "fashion",
-    "hous",
-    "investigating",
-    "italian",
-    "luxury",
-    "ransomware",
-    "suspected"
-   ]
-  },
-  {
-   "at": "2026-12-17T16:00:11.697712+00:00",
-   "tokens": [
-    "customer",
-    "data",
-    "development",
-    "exposed",
-    "hacked",
-    "redi",
-    "system"
-   ]
-  },
-  {
-   "at": "2026-12-17T16:00:11.697712+00:00",
-   "tokens": [
-    "department",
-    "hacked",
-    "justice",
-    "nemesii",
-    "reportedly",
-    "vulnerability"
-   ]
-  },
-  {
    "at": "2026-12-17T20:31:10.919845+00:00",
    "tokens": [
     "actively",
@@ -2308,6 +2239,18 @@
     "impact",
     "konami",
     "million"
+   ]
+  },
+  {
+   "at": "2026-12-20T17:38:20.697466+00:00",
+   "tokens": [
+    "attack",
+    "energy",
+    "hacker",
+    "russian-backed",
+    "sector",
+    "sentenced",
+    "u.s."
    ]
   }
  ],
@@ -2724,6 +2667,7 @@
   "news:https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs": "2026-12-01T20:37:57.540963+00:00",
   "news:https://therecord.media/crypto-thefts-hit-record-ten-billion": "2026-12-18T10:06:09.808950+00:00",
   "news:https://therecord.media/cryptography-google-chrome-security": "2026-12-04T18:30:01.012506+00:00",
+  "news:https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns": "2026-12-20T17:38:20.697466+00:00",
   "news:https://therecord.media/cyberattack-college-board-ai": "2026-12-01T02:53:53.419666+00:00",
   "news:https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site": "2026-12-01T20:37:57.540963+00:00",
   "news:https://therecord.media/czech-republic-cyberattack-babis": "2026-12-16T15:41:09.263336+00:00",
@@ -2780,6 +2724,7 @@
   "news:https://therecord.media/russian-hacker-artem-revenskii-sentenced": "2026-12-18T10:06:09.808950+00:00",
   "news:https://therecord.media/sap-germany-cyberattack-github": "2026-11-27T17:57:28.507999+00:00",
   "news:https://therecord.media/securitalia-italy-security-company-fined-tracking-workers": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump": "2026-12-20T17:38:20.697466+00:00",
   "news:https://therecord.media/social-security-cuts-links-to-state-systems-unemployment": "2026-12-15T10:14:52.997042+00:00",
   "news:https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack": "2026-12-08T16:29:58.020788+00:00",
   "news:https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat": "2026-12-17T20:31:10.919845+00:00",
@@ -2909,6 +2854,7 @@
   "news:https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/": "2026-12-04T18:30:01.012506+00:00",
   "news:https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/": "2026-12-07T15:56:58.264255+00:00",
   "news:https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/": "2026-12-05T01:19:27.612882+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": "2026-12-20T17:38:20.697466+00:00",
   "news:https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/": "2026-12-15T10:14:52.997042+00:00",
   "news:https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": "2026-12-16T04:47:15.577998+00:00",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/": "2026-12-16T22:48:07.302626+00:00",
@@ -3074,6 +3020,7 @@
   "news:https://www.darkreading.com/cybersecurity-operations/cyber-experts-fight-artex-antifox": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/getting-past-post-quantum-cryptography-discovery": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans": "2026-12-20T17:38:20.697466+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots": "2026-12-16T15:41:09.263336+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support": "2026-12-18T16:13:54.174676+00:00",

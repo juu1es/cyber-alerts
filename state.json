@@ -1656,12 +1656,14 @@
   "CVE-2026-134624",
   "CVE-2026-136716",
   "CVE-2026-136858",
+  "CVE-2026-138442",
   "CVE-2026-139934",
   "CVE-2026-140097",
   "CVE-2026-142119",
   "CVE-2026-142383",
   "CVE-2026-142748",
   "CVE-2026-144435",
+  "CVE-2026-145459",
   "CVE-2026-145693",
   "CVE-2026-145705",
   "CVE-2026-145717",
@@ -2176,6 +2178,92 @@
     "practitioner",
     "used"
    ]
+  },
+  {
+   "at": "2026-12-22T22:24:24.804941+00:00",
+   "tokens": [
+    "actively",
+    "cve-2026-138442",
+    "exploited",
+    "platform",
+    "servicenow"
+   ]
+  },
+  {
+   "at": "2026-12-22T22:24:24.804941+00:00",
+   "tokens": [
+    "actively",
+    "apple",
+    "cve-2026-145459",
+    "exploited",
+    "ios",
+    "ipado"
+   ]
+  },
+  {
+   "at": "2026-12-22T22:24:24.804941+00:00",
+   "tokens": [
+    "breach",
+    "cloud",
+    "data",
+    "dicker",
+    "environment",
+    "hacker",
+    "microsoft",
+    "partner"
+   ]
+  },
+  {
+   "at": "2026-12-22T22:24:24.804941+00:00",
+   "tokens": [
+    "chain",
+    "devic",
+    "google",
+    "messag",
+    "open",
+    "rce",
+    "takeover",
+    "zero-click"
+   ]
+  },
+  {
+   "at": "2026-12-22T22:24:24.804941+00:00",
+   "tokens": [
+    "9.3",
+    "critical",
+    "cve-2026-113805",
+    "window"
+   ]
+  },
+  {
+   "at": "2026-12-22T22:24:24.804941+00:00",
+   "tokens": [
+    "4.3",
+    "black",
+    "breach",
+    "card",
+    "center",
+    "during",
+    "friday",
+    "guitar",
+    "info",
+    "million",
+    "payment",
+    "stolen"
+   ]
+  },
+  {
+   "at": "2026-12-22T22:24:24.804941+00:00",
+   "tokens": [
+    "accessed",
+    "confirm",
+    "cyber",
+    "data",
+    "incident",
+    "labour",
+    "member",
+    "party"
+   ]
   }
  ],
  "sent": {
@@ -2205,12 +2293,14 @@
   "kev:CVE-2026-133146": "2026-12-17T20:31:10.919845+00:00",
   "kev:CVE-2026-136716": "2026-11-28T01:22:35.719954+00:00",
   "kev:CVE-2026-136858": "2026-12-10T21:09:52.925068+00:00",
+  "kev:CVE-2026-138442": "2026-12-22T22:24:24.804941+00:00",
   "kev:CVE-2026-139934": "2026-12-05T01:19:27.612882+00:00",
   "kev:CVE-2026-140097": "2026-12-12T04:04:50.326346+00:00",
   "kev:CVE-2026-142119": "2026-12-16T04:47:15.577998+00:00",
   "kev:CVE-2026-142383": "2026-12-16T22:48:07.302626+00:00",
   "kev:CVE-2026-142748": "2026-12-10T05:20:30.806297+00:00",
   "kev:CVE-2026-144435": "2026-12-10T05:20:30.806297+00:00",
+  "kev:CVE-2026-145459": "2026-12-22T22:24:24.804941+00:00",
   "kev:CVE-2026-145693": "2026-12-08T04:56:04.561624+00:00",
   "kev:CVE-2026-145705": "2026-12-16T22:48:07.302626+00:00",
   "kev:CVE-2026-145717": "2026-12-10T05:20:30.806297+00:00",
@@ -2332,6 +2422,7 @@
   "news:/node/25982": "2026-12-17T20:31:10.919845+00:00",
   "news:/node/25986": "2026-12-17T23:51:07.295039+00:00",
   "news:/node/25999": "2026-12-18T23:54:42.179332+00:00",
+  "news:/node/26002": "2026-12-22T22:24:24.804941+00:00",
   "news:https://krebsonsecurity.com/?p=74306": "2026-12-02T16:27:02.034818+00:00",
   "news:https://krebsonsecurity.com/?p=74435": "2026-11-27T17:57:28.507999+00:00",
   "news:https://krebsonsecurity.com/?p=74474": "2026-11-27T17:57:28.507999+00:00",
@@ -2481,6 +2572,7 @@
   "news:https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": "2026-12-02T22:22:57.022065+00:00",
   "news:https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html": "2026-12-08T16:29:58.020788+00:00",
   "news:https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": "2026-12-22T22:24:24.804941+00:00",
   "news:https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html": "2026-12-17T16:00:11.697712+00:00",
   "news:https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": "2026-12-22T17:29:49.421787+00:00",
   "news:https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html": "2026-12-12T04:04:50.326346+00:00",
@@ -2529,6 +2621,7 @@
   "news:https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": "2026-12-14T12:21:53.329151+00:00",
   "news:https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html": "2026-12-21T13:18:43.748340+00:00",
   "news:https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": "2026-12-12T19:33:36.349168+00:00",
+  "news:https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": "2026-12-22T22:24:24.804941+00:00",
   "news:https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": "2026-12-02T16:27:02.034818+00:00",
   "news:https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html": "2026-12-16T22:48:07.302626+00:00",
   "news:https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": "2026-12-07T15:56:58.264255+00:00",
@@ -2623,6 +2716,7 @@
   "news:https://therecord.media/flock-safety-cameras-layoffs": "2026-12-02T22:22:57.022065+00:00",
   "news:https://therecord.media/france-afp-hit-by-cyberattack": "2026-11-27T17:57:28.507999+00:00",
   "news:https://therecord.media/france-cyberattack-bred-breach": "2026-12-03T18:26:21.784610+00:00",
+  "news:https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children": "2026-12-22T22:24:24.804941+00:00",
   "news:https://therecord.media/gchq-recruitment-problem-getting-worse": "2026-12-10T21:09:52.925068+00:00",
   "news:https://therecord.media/germany-android-malware-infection": "2026-12-17T16:00:11.697712+00:00",
   "news:https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted": "2026-12-02T16:27:02.034818+00:00",
@@ -2630,6 +2724,7 @@
   "news:https://therecord.media/google-ai-overview-ftc": "2026-12-17T16:00:11.697712+00:00",
   "news:https://therecord.media/google-allows-search-history-users-opt-out-ai-training": "2026-12-01T02:53:53.419666+00:00",
   "news:https://therecord.media/greece-tax-portal-myaade-disruption": "2026-12-07T15:56:58.264255+00:00",
+  "news:https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach": "2026-12-22T22:24:24.804941+00:00",
   "news:https://therecord.media/hackers-target-israeli-company-with-military-ties-iran": "2026-12-16T15:41:09.263336+00:00",
   "news:https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism": "2026-12-22T17:29:49.421787+00:00",
   "news:https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate": "2026-12-17T16:00:11.697712+00:00",
@@ -2689,6 +2784,7 @@
   "news:https://therecord.media/uk-blames-fsb-for-energy-cyberattack": "2026-12-14T12:21:53.329151+00:00",
   "news:https://therecord.media/uk-cryptography-cyber-encryption": "2026-12-03T18:26:21.784610+00:00",
   "news:https://therecord.media/uk-department-work-pensions-cyber-incident": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://therecord.media/uk-labor-party-data-breach": "2026-12-22T22:24:24.804941+00:00",
   "news:https://therecord.media/uk-national-cyber-action-plan": "2026-12-09T14:47:42.401328+00:00",
   "news:https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development": "2026-12-22T17:29:49.421787+00:00",
   "news:https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media": "2026-12-09T02:05:36.313396+00:00",
@@ -2702,6 +2798,7 @@
   "news:https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/": "2026-12-01T20:37:57.540963+00:00",
   "news:https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/": "2026-12-02T16:27:02.034818+00:00",
+  "news:https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": "2026-12-22T22:24:24.804941+00:00",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/": "2026-12-10T21:09:52.925068+00:00",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/": "2026-12-11T10:56:10.337846+00:00",
   "news:https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/": "2026-12-09T02:05:36.313396+00:00",
@@ -2814,6 +2911,7 @@
   "news:https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/": "2026-12-05T01:19:27.612882+00:00",
   "news:https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": "2026-12-20T17:38:20.697466+00:00",
   "news:https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/": "2026-12-15T10:14:52.997042+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/": "2026-12-22T22:24:24.804941+00:00",
   "news:https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": "2026-12-16T04:47:15.577998+00:00",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/": "2026-12-16T22:48:07.302626+00:00",
   "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/": "2026-12-01T02:53:53.419666+00:00",
@@ -3022,6 +3120,7 @@
   "news:https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs": "2026-12-01T02:53:53.419666+00:00",
   "news:https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains": "2026-12-21T21:45:45.592103+00:00",
+  "news:https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages": "2026-12-22T22:24:24.804941+00:00",
   "news:https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack": "2026-12-18T20:37:21.409674+00:00",
   "news:https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365": "2026-12-16T04:47:15.577998+00:00",
   "news:https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat": "2026-11-27T17:57:28.507999+00:00",
@@ -3233,6 +3332,7 @@
   "nvd:CVE-2026-108145": "2026-12-04T09:48:16.646790+00:00",
   "nvd:CVE-2026-110739": "2026-11-27T17:57:28.507999+00:00",
   "nvd:CVE-2026-112732": "2026-12-03T18:26:21.784610+00:00",
+  "nvd:CVE-2026-113805": "2026-12-22T22:24:24.804941+00:00",
   "nvd:CVE-2026-115407": "2026-12-02T22:22:57.022065+00:00",
   "nvd:CVE-2026-115487": "2026-12-15T10:14:52.997042+00:00",
   "nvd:CVE-2026-115867": "2026-11-27T17:57:28.507999+00:00",

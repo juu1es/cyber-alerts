@@ -2068,6 +2068,60 @@
     "illustrat",
     "interview"
    ]
+  },
+  {
+   "at": "2026-12-22T09:58:29.292472+00:00",
+   "tokens": [
+    "apple",
+    "attack",
+    "exploitation",
+    "iphone",
+    "patch",
+    "suspected",
+    "targeted",
+    "vulnerability",
+    "zero-day"
+   ]
+  },
+  {
+   "at": "2026-12-22T09:58:29.292472+00:00",
+   "tokens": [
+    "breachforum",
+    "charg",
+    "forum",
+    "hacker",
+    "member",
+    "operating",
+    "shinyhunter"
+   ]
+  },
+  {
+   "at": "2026-12-22T09:58:29.292472+00:00",
+   "tokens": [
+    "13-year-old",
+    "acces",
+    "attacker",
+    "flaw",
+    "give",
+    "interface",
+    "openwrt",
+    "patch",
+    "root",
+    "router",
+    "web"
+   ]
+  },
+  {
+   "at": "2026-12-22T09:58:29.292472+00:00",
+   "tokens": [
+    "alleged",
+    "compani",
+    "hack",
+    "indictment",
+    "shinyhunter",
+    "u.s.",
+    "unseal"
+   ]
   }
  ],
  "sent": {
@@ -2318,6 +2372,7 @@
   "news:https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": "2026-12-18T16:13:54.174676+00:00",
   "news:https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": "2026-12-07T15:56:58.264255+00:00",
   "news:https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": "2026-12-16T04:47:15.577998+00:00",
+  "news:https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": "2026-12-22T09:58:29.292472+00:00",
   "news:https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": "2026-12-04T18:30:01.012506+00:00",
   "news:https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": "2026-12-14T12:21:53.329151+00:00",
@@ -2333,6 +2388,7 @@
   "news:https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html": "2026-12-16T22:48:07.302626+00:00",
   "news:https://thehackernews.com/2026/12/citizen-developer-security-why-every.html": "2026-12-16T04:47:15.577998+00:00",
   "news:https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html": "2026-12-11T10:56:10.337846+00:00",
+  "news:https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html": "2026-12-22T09:58:29.292472+00:00",
   "news:https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html": "2026-12-09T02:05:36.313396+00:00",
   "news:https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html": "2026-12-05T09:24:00.751064+00:00",
   "news:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html": "2026-12-04T09:48:16.646790+00:00",
@@ -2411,6 +2467,7 @@
   "news:https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html": "2026-12-15T10:14:52.997042+00:00",
   "news:https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": "2026-12-02T16:27:02.034818+00:00",
   "news:https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html": "2026-12-12T19:33:36.349168+00:00",
+  "news:https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html": "2026-12-22T09:58:29.292472+00:00",
   "news:https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": "2026-12-09T14:47:42.401328+00:00",
   "news:https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html": "2026-12-11T10:56:10.337846+00:00",
   "news:https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": "2026-12-14T12:21:53.329151+00:00",
@@ -2429,6 +2486,7 @@
   "news:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html": "2026-12-15T10:14:52.997042+00:00",
   "news:https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": "2026-12-06T00:23:53.392274+00:00",
+  "news:https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": "2026-12-22T09:58:29.292472+00:00",
   "news:https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html": "2026-12-10T21:09:52.925068+00:00",
   "news:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": "2026-12-07T15:56:58.264255+00:00",
@@ -2465,6 +2523,7 @@
   "news:https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html": "2026-12-10T21:09:52.925068+00:00",
   "news:https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": "2026-12-16T15:41:09.263336+00:00",
   "news:https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": "2026-12-04T09:48:16.646790+00:00",
+  "news:https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": "2026-12-22T09:58:29.292472+00:00",
   "news:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": "2026-12-08T04:56:04.561624+00:00",
   "news:https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": "2026-12-08T16:29:58.020788+00:00",
@@ -2779,6 +2838,7 @@
   "news:https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": "2026-12-12T04:04:50.326346+00:00",
   "news:https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/": "2026-12-22T09:58:29.292472+00:00",
   "news:https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": "2026-12-17T02:54:33.372735+00:00",
   "news:https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": "2026-12-04T18:30:01.012506+00:00",
   "news:https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/": "2026-12-16T15:41:09.263336+00:00",
@@ -3083,6 +3143,8 @@
   "news:https://www.securityweek.com/?p=51631": "2026-12-21T13:18:43.748340+00:00",
   "news:https://www.securityweek.com/?p=51634": "2026-12-21T21:45:45.592103+00:00",
   "news:https://www.securityweek.com/?p=51641": "2026-12-21T21:45:45.592103+00:00",
+  "news:https://www.securityweek.com/?p=51643": "2026-12-22T09:58:29.292472+00:00",
+  "news:https://www.securityweek.com/?p=51646": "2026-12-22T09:58:29.292472+00:00",
   "nvd:CVE-2026-100051": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-100100": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-105479": "2026-12-04T09:48:16.646790+00:00",

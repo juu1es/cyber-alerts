@@ -2287,6 +2287,31 @@
     "sompo",
     "warn"
    ]
+  },
+  {
+   "at": "2026-12-23T09:14:27.934528+00:00",
+   "tokens": [
+    "attack",
+    "critical",
+    "linked",
+    "trellix",
+    "vulnerabiliti",
+    "zero-day"
+   ]
+  },
+  {
+   "at": "2026-12-23T09:14:27.934528+00:00",
+   "tokens": [
+    "190",
+    "crypto",
+    "guilty",
+    "heist",
+    "laundering",
+    "man",
+    "million",
+    "plead",
+    "stolen"
+   ]
   }
  ],
  "sent": {
@@ -2599,6 +2624,7 @@
   "news:https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html": "2026-12-17T16:00:11.697712+00:00",
   "news:https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": "2026-12-22T17:29:49.421787+00:00",
   "news:https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html": "2026-12-12T04:04:50.326346+00:00",
+  "news:https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": "2026-12-23T09:14:27.934528+00:00",
   "news:https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/hackers-breach-julia-programming.html": "2026-12-16T22:48:07.302626+00:00",
   "news:https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html": "2026-12-17T09:28:05.652114+00:00",
@@ -2699,6 +2725,7 @@
   "news:https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": "2026-12-22T09:58:29.292472+00:00",
   "news:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": "2026-12-08T04:56:04.561624+00:00",
+  "news:https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": "2026-12-23T09:14:27.934528+00:00",
   "news:https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": "2026-12-08T16:29:58.020788+00:00",
   "news:https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html": "2026-12-17T16:00:11.697712+00:00",
@@ -2963,6 +2990,7 @@
   "news:https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": "2026-12-06T23:15:44.388840+00:00",
   "news:https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/": "2026-12-16T22:48:07.302626+00:00",
   "news:https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/": "2026-12-23T09:14:27.934528+00:00",
   "news:https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": "2026-12-04T18:30:01.012506+00:00",
   "news:https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/": "2026-12-15T10:14:52.997042+00:00",
   "news:https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/": "2026-12-10T21:09:52.925068+00:00",
@@ -3345,6 +3373,7 @@
   "news:https://www.securityweek.com/?p=51659": "2026-12-22T17:29:49.421787+00:00",
   "news:https://www.securityweek.com/?p=51661": "2026-12-22T17:29:49.421787+00:00",
   "news:https://www.securityweek.com/?p=51664": "2026-12-22T17:29:49.421787+00:00",
+  "news:https://www.securityweek.com/?p=51688": "2026-12-23T09:14:27.934528+00:00",
   "nvd:CVE-2026-100051": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-100100": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-105479": "2026-12-04T09:48:16.646790+00:00",
@@ -3557,6 +3586,7 @@
   "nvd:CVE-2026-146029": "2026-12-17T16:00:11.697712+00:00",
   "nvd:CVE-2026-146045": "2026-12-17T16:00:11.697712+00:00",
   "nvd:CVE-2026-146174": "2026-12-17T16:00:11.697712+00:00",
+  "nvd:CVE-2026-146269": "2026-12-23T09:14:27.934528+00:00",
   "nvd:CVE-2026-147105": "2026-12-16T04:47:15.577998+00:00",
   "nvd:CVE-2026-147577": "2026-12-10T05:20:30.806297+00:00",
   "nvd:CVE-2026-147852": "2026-12-10T05:20:30.806297+00:00",

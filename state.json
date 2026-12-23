@@ -2264,6 +2264,29 @@
     "member",
     "party"
    ]
+  },
+  {
+   "at": "2026-12-23T02:46:49.856373+00:00",
+   "tokens": [
+    "9.3",
+    "critical",
+    "cve-2026-158278",
+    "github"
+   ]
+  },
+  {
+   "at": "2026-12-23T02:46:49.856373+00:00",
+   "tokens": [
+    "27.6",
+    "breach",
+    "exposing",
+    "giant",
+    "insurance",
+    "million",
+    "record",
+    "sompo",
+    "warn"
+   ]
   }
  ],
  "sent": {
@@ -2929,6 +2952,7 @@
   "news:https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/": "2026-12-03T18:26:21.784610+00:00",
   "news:https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/": "2026-12-02T16:27:02.034818+00:00",
   "news:https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/": "2026-12-16T15:41:09.263336+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/": "2026-12-23T02:46:49.856373+00:00",
   "news:https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": "2026-12-01T02:53:53.419666+00:00",
   "news:https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": "2026-12-22T17:29:49.421787+00:00",
   "news:https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/": "2026-12-09T14:47:42.401328+00:00",
@@ -3055,6 +3079,7 @@
   "news:https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews": "2026-12-22T02:55:13.297724+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall": "2026-12-17T23:51:07.295039+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted": "2026-12-23T02:46:49.856373+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa": "2026-12-02T16:27:02.034818+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks": "2026-11-27T17:57:28.507999+00:00",
@@ -3657,6 +3682,7 @@
   "nvd:CVE-2026-154998": "2026-12-17T16:00:11.697712+00:00",
   "nvd:CVE-2026-155242": "2026-12-17T20:31:10.919845+00:00",
   "nvd:CVE-2026-155382": "2026-12-20T23:57:48.989777+00:00",
+  "nvd:CVE-2026-158278": "2026-12-23T02:46:49.856373+00:00",
   "nvd:CVE-2026-18407": "2026-12-11T10:56:10.337846+00:00",
   "nvd:CVE-2026-28706": "2026-12-16T22:48:07.302626+00:00",
   "nvd:CVE-2026-44816": "2026-12-09T14:47:42.401328+00:00",

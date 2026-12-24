@@ -2442,6 +2442,20 @@
     "insurer",
     "risk"
    ]
+  },
+  {
+   "at": "2026-12-24T21:14:12.265802+00:00",
+   "tokens": [
+    "active",
+    "exploitation",
+    "flaw",
+    "internet-facing",
+    "multiple",
+    "papercut",
+    "server",
+    "unpatched",
+    "warn"
+   ]
   }
  ],
  "sent": {
@@ -2833,6 +2847,7 @@
   "news:https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": "2026-12-06T00:23:53.392274+00:00",
   "news:https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": "2026-12-22T09:58:29.292472+00:00",
   "news:https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html": "2026-12-10T21:09:52.925068+00:00",
+  "news:https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": "2026-12-24T21:14:12.265802+00:00",
   "news:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": "2026-12-07T15:56:58.264255+00:00",
   "news:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": "2026-12-03T18:26:21.784610+00:00",
@@ -3207,6 +3222,7 @@
   "news:https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/": "2026-12-23T16:44:32.074476+00:00",
   "news:https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/": "2026-12-10T21:09:52.925068+00:00",
   "news:https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": "2026-12-18T20:37:21.409674+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/": "2026-12-24T21:14:12.265802+00:00",
   "news:https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": "2026-12-18T10:06:09.808950+00:00",
   "news:https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/": "2026-12-07T15:56:58.264255+00:00",
@@ -3316,6 +3332,7 @@
   "news:https://www.darkreading.com/cybersecurity-operations/cyber-experts-fight-artex-antifox": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/getting-past-post-quantum-cryptography-discovery": "2026-11-27T17:57:28.507999+00:00",
+  "news:https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks": "2026-12-24T21:14:12.265802+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans": "2026-12-20T17:38:20.697466+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data": "2026-11-27T17:57:28.507999+00:00",
   "news:https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots": "2026-12-16T15:41:09.263336+00:00",

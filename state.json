@@ -1871,60 +1871,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-22T09:58:29.292472+00:00",
-   "tokens": [
-    "apple",
-    "attack",
-    "exploitation",
-    "iphone",
-    "patch",
-    "suspected",
-    "targeted",
-    "vulnerability",
-    "zero-day"
-   ]
-  },
-  {
-   "at": "2026-12-22T09:58:29.292472+00:00",
-   "tokens": [
-    "breachforum",
-    "charg",
-    "forum",
-    "hacker",
-    "member",
-    "operating",
-    "shinyhunter"
-   ]
-  },
-  {
-   "at": "2026-12-22T09:58:29.292472+00:00",
-   "tokens": [
-    "13-year-old",
-    "acces",
-    "attacker",
-    "flaw",
-    "give",
-    "interface",
-    "openwrt",
-    "patch",
-    "root",
-    "router",
-    "web"
-   ]
-  },
-  {
-   "at": "2026-12-22T09:58:29.292472+00:00",
-   "tokens": [
-    "alleged",
-    "compani",
-    "hack",
-    "indictment",
-    "shinyhunter",
-    "u.s.",
-    "unseal"
-   ]
-  },
-  {
    "at": "2026-12-22T17:29:49.421787+00:00",
    "tokens": [
     "abuse",
@@ -2416,6 +2362,38 @@
     "critical",
     "cve-2026-143802"
    ]
+  },
+  {
+   "at": "2026-12-25T15:38:59.799778+00:00",
+   "tokens": [
+    "blindingcan",
+    "chrome",
+    "decrypt",
+    "deploy",
+    "edge",
+    "lazaru",
+    "password",
+    "rewritten",
+    "tool"
+   ]
+  },
+  {
+   "at": "2026-12-25T15:38:59.799778+00:00",
+   "tokens": [
+    "energy",
+    "firm",
+    "flaw",
+    "hacked",
+    "news",
+    "other",
+    "polish",
+    "quantum",
+    "research",
+    "rsa",
+    "smb",
+    "unpatched",
+    "window"
+   ]
   }
  ],
  "sent": {
@@ -2777,6 +2755,7 @@
   "news:https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": "2026-12-09T14:47:42.401328+00:00",
   "news:https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html": "2026-12-21T21:45:45.592103+00:00",
+  "news:https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html": "2026-12-25T15:38:59.799778+00:00",
   "news:https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": "2026-12-25T08:00:41.462452+00:00",
   "news:https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html": "2026-12-12T19:33:36.349168+00:00",
   "news:https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html": "2026-12-08T16:29:58.020788+00:00",
@@ -2822,6 +2801,7 @@
   "news:https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html": "2026-12-21T21:45:45.592103+00:00",
   "news:https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": "2026-12-23T16:44:32.074476+00:00",
   "news:https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html": "2026-12-21T21:45:45.592103+00:00",
+  "news:https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html": "2026-12-25T15:38:59.799778+00:00",
   "news:https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": "2026-12-09T14:47:42.401328+00:00",
   "news:https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": "2026-12-25T08:00:41.462452+00:00",
   "news:https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": "2026-12-15T10:14:52.997042+00:00",
@@ -3099,6 +3079,7 @@
   "news:https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": "2026-12-05T18:20:46.442660+00:00",
   "news:https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/": "2026-12-01T02:53:53.419666+00:00",
   "news:https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/": "2026-12-04T18:30:01.012506+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/": "2026-12-25T15:38:59.799778+00:00",
   "news:https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/": "2026-12-07T15:56:58.264255+00:00",
   "news:https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/": "2026-12-05T01:19:27.612882+00:00",
   "news:https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": "2026-12-20T17:38:20.697466+00:00",
@@ -3538,6 +3519,7 @@
   "news:https://www.securityweek.com/?p=51700": "2026-12-23T16:44:32.074476+00:00",
   "news:https://www.securityweek.com/?p=51702": "2026-12-24T08:41:17.531887+00:00",
   "news:https://www.securityweek.com/?p=51704": "2026-12-24T15:57:30.247598+00:00",
+  "news:https://www.securityweek.com/?p=51706": "2026-12-25T15:38:59.799778+00:00",
   "news:https://www.securityweek.com/?p=51711": "2026-12-24T15:57:30.247598+00:00",
   "news:https://www.securityweek.com/?p=51713": "2026-12-24T15:57:30.247598+00:00",
   "news:https://www.securityweek.com/?p=51715": "2026-12-24T15:57:30.247598+00:00",

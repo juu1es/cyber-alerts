@@ -1871,106 +1871,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-22T17:29:49.421787+00:00",
-   "tokens": [
-    "abuse",
-    "cloud",
-    "credential",
-    "developer",
-    "hacker",
-    "pipeline",
-    "pymilvu",
-    "release",
-    "target"
-   ]
-  },
-  {
-   "at": "2026-12-22T17:29:49.421787+00:00",
-   "tokens": [
-    "9.8",
-    "critical",
-    "cve-2026-67467",
-    "linux"
-   ]
-  },
-  {
-   "at": "2026-12-22T17:29:49.421787+00:00",
-   "tokens": [
-    "cabal",
-    "claim",
-    "confirm",
-    "cyberattack",
-    "data",
-    "theft",
-    "usps"
-   ]
-  },
-  {
-   "at": "2026-12-22T17:29:49.421787+00:00",
-   "tokens": [
-    "activity",
-    "contained",
-    "cyberattack",
-    "finding",
-    "server",
-    "suspiciou",
-    "usps"
-   ]
-  },
-  {
-   "at": "2026-12-22T17:29:49.421787+00:00",
-   "tokens": [
-    "chain",
-    "cyberattack",
-    "disrupt",
-    "major",
-    "pharmacy",
-    "russian",
-    "suspected"
-   ]
-  },
-  {
-   "at": "2026-12-22T17:29:49.421787+00:00",
-   "tokens": [
-    "8.5",
-    "agency",
-    "british",
-    "claim",
-    "cover-up",
-    "data",
-    "hack",
-    "million",
-    "people",
-    "reject",
-    "stolen",
-    "tax"
-   ]
-  },
-  {
-   "at": "2026-12-22T17:29:49.421787+00:00",
-   "tokens": [
-    "address",
-    "breach",
-    "data",
-    "email",
-    "exposed",
-    "million",
-    "nestle"
-   ]
-  },
-  {
-   "at": "2026-12-22T17:29:49.421787+00:00",
-   "tokens": [
-    "000",
-    "cyberattack",
-    "disrupt",
-    "healthcare",
-    "platform",
-    "practitioner",
-    "used"
-   ]
-  },
-  {
    "at": "2026-12-22T22:24:24.804941+00:00",
    "tokens": [
     "actively",
@@ -2394,6 +2294,24 @@
     "unpatched",
     "window"
    ]
+  },
+  {
+   "at": "2026-12-25T20:54:03.090224+00:00",
+   "tokens": [
+    "adminer",
+    "critical",
+    "docker",
+    "fix",
+    "flaw",
+    "image",
+    "official",
+    "pre-auth",
+    "rce",
+    "ship",
+    "still",
+    "version",
+    "vulnerable"
+   ]
   }
  ],
  "sent": {
@@ -2643,6 +2561,7 @@
   "news:https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html": "2026-12-09T02:05:36.313396+00:00",
   "news:https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": "2026-12-23T16:44:32.074476+00:00",
   "news:https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": "2026-12-03T18:26:21.784610+00:00",
+  "news:https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": "2026-12-25T20:54:03.090224+00:00",
   "news:https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": "2026-12-17T16:00:11.697712+00:00",
   "news:https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html": "2026-12-08T04:56:04.561624+00:00",
   "news:https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html": "2026-12-17T16:00:11.697712+00:00",
@@ -2658,6 +2577,7 @@
   "news:https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": "2026-12-22T09:58:29.292472+00:00",
   "news:https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": "2026-12-04T18:30:01.012506+00:00",
+  "news:https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": "2026-12-25T20:54:03.090224+00:00",
   "news:https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": "2026-12-23T16:44:32.074476+00:00",
   "news:https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": "2026-12-24T15:57:30.247598+00:00",
   "news:https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": "2026-12-14T12:21:53.329151+00:00",
@@ -2726,6 +2646,7 @@
   "news:https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html": "2026-12-23T16:44:32.074476+00:00",
   "news:https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": "2026-12-05T18:20:46.442660+00:00",
   "news:https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html": "2026-12-10T21:09:52.925068+00:00",
+  "news:https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": "2026-12-25T20:54:03.090224+00:00",
   "news:https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": "2026-12-17T09:28:05.652114+00:00",
   "news:https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": "2026-12-17T09:28:05.652114+00:00",
   "news:https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html": "2026-12-12T04:04:50.326346+00:00",

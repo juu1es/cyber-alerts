@@ -1871,29 +1871,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-22T02:55:13.297724+00:00",
-   "tokens": [
-    "alleged",
-    "detail",
-    "emerge",
-    "indicted",
-    "member",
-    "murder-for-hire",
-    "shinyhunter"
-   ]
-  },
-  {
-   "at": "2026-12-22T02:55:13.297724+00:00",
-   "tokens": [
-    "1password",
-    "breach",
-    "danger",
-    "fake",
-    "illustrat",
-    "interview"
-   ]
-  },
-  {
    "at": "2026-12-22T09:58:29.292472+00:00",
    "tokens": [
     "apple",
@@ -2415,6 +2392,30 @@
     "critical",
     "cve-2026-159580"
    ]
+  },
+  {
+   "at": "2026-12-25T08:00:41.462452+00:00",
+   "tokens": [
+    "anacron",
+    "backdoor",
+    "debian",
+    "google",
+    "hidden",
+    "linux",
+    "package",
+    "shipped",
+    "ubuntu",
+    "uncover"
+   ]
+  },
+  {
+   "at": "2026-12-25T08:00:41.462452+00:00",
+   "tokens": [
+    "9.3",
+    "aws",
+    "critical",
+    "cve-2026-143802"
+   ]
   }
  ],
  "sent": {
@@ -2734,6 +2735,7 @@
   "news:https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": "2026-12-02T22:22:57.022065+00:00",
   "news:https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html": "2026-12-08T16:29:58.020788+00:00",
   "news:https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": "2026-12-25T08:00:41.462452+00:00",
   "news:https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": "2026-12-23T16:44:32.074476+00:00",
   "news:https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": "2026-12-22T22:24:24.804941+00:00",
   "news:https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html": "2026-12-17T16:00:11.697712+00:00",
@@ -2775,6 +2777,7 @@
   "news:https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": "2026-12-09T14:47:42.401328+00:00",
   "news:https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html": "2026-12-21T21:45:45.592103+00:00",
+  "news:https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": "2026-12-25T08:00:41.462452+00:00",
   "news:https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html": "2026-12-12T19:33:36.349168+00:00",
   "news:https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html": "2026-12-08T16:29:58.020788+00:00",
   "news:https://thehackernews.com/2026/12/lunex-stealer-targets-european.html": "2026-12-03T18:26:21.784610+00:00",
@@ -2820,6 +2823,7 @@
   "news:https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": "2026-12-23T16:44:32.074476+00:00",
   "news:https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html": "2026-12-21T21:45:45.592103+00:00",
   "news:https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": "2026-12-09T14:47:42.401328+00:00",
+  "news:https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": "2026-12-25T08:00:41.462452+00:00",
   "news:https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": "2026-12-15T10:14:52.997042+00:00",
   "news:https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": "2026-12-24T15:57:30.247598+00:00",
   "news:https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": "2026-12-10T05:20:30.806297+00:00",
@@ -3735,6 +3739,7 @@
   "nvd:CVE-2026-143522": "2026-12-07T15:56:58.264255+00:00",
   "nvd:CVE-2026-143551": "2026-12-07T15:56:58.264255+00:00",
   "nvd:CVE-2026-143754": "2026-12-07T15:56:58.264255+00:00",
+  "nvd:CVE-2026-143802": "2026-12-25T08:00:41.462452+00:00",
   "nvd:CVE-2026-144371": "2026-12-09T02:05:36.313396+00:00",
   "nvd:CVE-2026-144516": "2026-12-16T04:47:15.577998+00:00",
   "nvd:CVE-2026-144517": "2026-12-16T04:47:15.577998+00:00",

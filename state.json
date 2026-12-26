@@ -1871,92 +1871,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-22T22:24:24.804941+00:00",
-   "tokens": [
-    "actively",
-    "cve-2026-138442",
-    "exploited",
-    "platform",
-    "servicenow"
-   ]
-  },
-  {
-   "at": "2026-12-22T22:24:24.804941+00:00",
-   "tokens": [
-    "actively",
-    "apple",
-    "cve-2026-145459",
-    "exploited",
-    "ios",
-    "ipado"
-   ]
-  },
-  {
-   "at": "2026-12-22T22:24:24.804941+00:00",
-   "tokens": [
-    "breach",
-    "cloud",
-    "data",
-    "dicker",
-    "environment",
-    "hacker",
-    "microsoft",
-    "partner"
-   ]
-  },
-  {
-   "at": "2026-12-22T22:24:24.804941+00:00",
-   "tokens": [
-    "chain",
-    "devic",
-    "google",
-    "messag",
-    "open",
-    "rce",
-    "takeover",
-    "zero-click"
-   ]
-  },
-  {
-   "at": "2026-12-22T22:24:24.804941+00:00",
-   "tokens": [
-    "9.3",
-    "critical",
-    "cve-2026-113805",
-    "window"
-   ]
-  },
-  {
-   "at": "2026-12-22T22:24:24.804941+00:00",
-   "tokens": [
-    "4.3",
-    "black",
-    "breach",
-    "card",
-    "center",
-    "during",
-    "friday",
-    "guitar",
-    "info",
-    "million",
-    "payment",
-    "stolen"
-   ]
-  },
-  {
-   "at": "2026-12-22T22:24:24.804941+00:00",
-   "tokens": [
-    "accessed",
-    "confirm",
-    "cyber",
-    "data",
-    "incident",
-    "labour",
-    "member",
-    "party"
-   ]
-  },
-  {
    "at": "2026-12-23T02:46:49.856373+00:00",
    "tokens": [
     "9.3",
@@ -2672,6 +2586,7 @@
   "news:https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html": "2026-12-09T14:47:42.401328+00:00",
   "news:https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html": "2026-12-14T12:21:53.329151+00:00",
   "news:https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html": "2026-12-12T04:04:50.326346+00:00",
+  "news:https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": "2026-12-26T00:58:42.136615+00:00",
   "news:https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html": "2026-12-21T13:18:43.748340+00:00",
   "news:https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": "2026-12-03T18:26:21.784610+00:00",
   "news:https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": "2026-12-09T14:47:42.401328+00:00",

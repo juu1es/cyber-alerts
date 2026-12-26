@@ -1871,29 +1871,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-23T02:46:49.856373+00:00",
-   "tokens": [
-    "9.3",
-    "critical",
-    "cve-2026-158278",
-    "github"
-   ]
-  },
-  {
-   "at": "2026-12-23T02:46:49.856373+00:00",
-   "tokens": [
-    "27.6",
-    "breach",
-    "exposing",
-    "giant",
-    "insurance",
-    "million",
-    "record",
-    "sompo",
-    "warn"
-   ]
-  },
-  {
    "at": "2026-12-23T09:14:27.934528+00:00",
    "tokens": [
     "attack",
@@ -2225,6 +2202,29 @@
     "still",
     "version",
     "vulnerable"
+   ]
+  },
+  {
+   "at": "2026-12-26T07:10:24.063328+00:00",
+   "tokens": [
+    "9.2",
+    "apple",
+    "critical",
+    "cve-2026-160088"
+   ]
+  },
+  {
+   "at": "2026-12-26T07:10:24.063328+00:00",
+   "tokens": [
+    "000",
+    "card",
+    "credit",
+    "customer",
+    "data",
+    "skimmer",
+    "stolen",
+    "supr",
+    "webrtc"
    ]
   }
  ],
@@ -2669,6 +2669,7 @@
   "news:https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": "2026-12-04T09:48:16.646790+00:00",
   "news:https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": "2026-12-22T09:58:29.292472+00:00",
   "news:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": "2026-12-01T20:37:57.540963+00:00",
+  "news:https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": "2026-12-26T07:10:24.063328+00:00",
   "news:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": "2026-12-08T04:56:04.561624+00:00",
   "news:https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": "2026-12-23T09:14:27.934528+00:00",
   "news:https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": "2026-12-08T16:29:58.020788+00:00",
@@ -3701,6 +3702,7 @@
   "nvd:CVE-2026-158278": "2026-12-23T02:46:49.856373+00:00",
   "nvd:CVE-2026-159426": "2026-12-24T15:57:30.247598+00:00",
   "nvd:CVE-2026-159580": "2026-12-25T01:27:21.087448+00:00",
+  "nvd:CVE-2026-160088": "2026-12-26T07:10:24.063328+00:00",
   "nvd:CVE-2026-18407": "2026-12-11T10:56:10.337846+00:00",
   "nvd:CVE-2026-28706": "2026-12-16T22:48:07.302626+00:00",
   "nvd:CVE-2026-44816": "2026-12-09T14:47:42.401328+00:00",

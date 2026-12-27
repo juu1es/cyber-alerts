@@ -1871,20 +1871,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-24T21:14:12.265802+00:00",
-   "tokens": [
-    "active",
-    "exploitation",
-    "flaw",
-    "internet-facing",
-    "multiple",
-    "papercut",
-    "server",
-    "unpatched",
-    "warn"
-   ]
-  },
-  {
    "at": "2026-12-25T01:27:21.087448+00:00",
    "tokens": [
     "9.0",
@@ -2149,7 +2135,12 @@
   "news:/node/26002": "2026-12-22T22:24:24.804941+00:00",
   "news:/node/26007": "2026-12-23T21:39:16.978338+00:00",
   "news:https://krebsonsecurity.com/?p=74306": "2026-12-02T16:27:02.034818+00:00",
+  "news:https://krebsonsecurity.com/?p=74550": "2026-12-27T23:56:50.926630+00:00",
+  "news:https://krebsonsecurity.com/?p=74588": "2026-12-27T23:56:50.926630+00:00",
+  "news:https://krebsonsecurity.com/?p=74619": "2026-12-27T23:56:50.926630+00:00",
   "news:https://krebsonsecurity.com/?p=74668": "2026-12-16T04:47:15.577998+00:00",
+  "news:https://krebsonsecurity.com/?p=74672": "2026-12-27T23:56:50.926630+00:00",
+  "news:https://krebsonsecurity.com/?p=74696": "2026-12-27T23:56:50.926630+00:00",
   "news:https://krebsonsecurity.com/?p=74753": "2026-12-12T04:04:50.326346+00:00",
   "news:https://krebsonsecurity.com/?p=74762": "2026-12-09T02:05:36.313396+00:00",
   "news:https://krebsonsecurity.com/?p=74848": "2026-12-22T02:55:13.297724+00:00",

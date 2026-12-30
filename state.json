@@ -2462,6 +2462,18 @@
     "urg",
     "vulnerabiliti"
    ]
+  },
+  {
+   "at": "2026-12-30T22:57:27.520603+00:00",
+   "tokens": [
+    "cancel",
+    "court",
+    "cyberattack",
+    "dat",
+    "island",
+    "rhode",
+    "year"
+   ]
   }
  ],
  "sent": {
@@ -2609,6 +2621,7 @@
   "news:/node/26007": "2026-12-23T21:39:16.978338+00:00",
   "news:/node/26017": "2026-12-29T00:41:40.698786+00:00",
   "news:/node/26022": "2026-12-29T22:09:30.295320+00:00",
+  "news:/node/26031": "2026-12-30T22:57:27.520603+00:00",
   "news:https://krebsonsecurity.com/?p=74306": "2026-12-02T16:27:02.034818+00:00",
   "news:https://krebsonsecurity.com/?p=74550": "2026-12-27T23:56:50.926630+00:00",
   "news:https://krebsonsecurity.com/?p=74588": "2026-12-27T23:56:50.926630+00:00",
@@ -2946,6 +2959,7 @@
   "news:https://therecord.media/nemesiis-autohunt": "2026-12-16T15:41:09.263336+00:00",
   "news:https://therecord.media/nestle-data-breach-two-groups-claim-hack": "2026-12-10T21:09:52.925068+00:00",
   "news:https://therecord.media/nhs-cyberattack-scotland-ransomware": "2026-12-16T15:41:09.263336+00:00",
+  "news:https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades": "2026-12-30T22:57:27.520603+00:00",
   "news:https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data": "2026-12-08T16:29:58.020788+00:00",
   "news:https://therecord.media/omaha-and-county-offices-closed-cyberattack": "2026-12-16T22:48:07.302626+00:00",
   "news:https://therecord.media/omaha-cyberattack-ransomware-nebraska": "2026-12-23T21:39:16.978338+00:00",
@@ -2963,6 +2977,7 @@
   "news:https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches": "2026-12-10T21:09:52.925068+00:00",
   "news:https://therecord.media/reddit-online-safety-uk-fine": "2026-12-07T15:56:58.264255+00:00",
   "news:https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand": "2026-12-11T10:56:10.337846+00:00",
+  "news:https://therecord.media/rhode-island-cancels-court-dates-after-incident": "2026-12-30T22:57:27.520603+00:00",
   "news:https://therecord.media/rotterdam-port-cyberattack-data": "2026-12-03T18:26:21.784610+00:00",
   "news:https://therecord.media/russia-kyiv-cyberattack-electricity": "2026-12-02T16:27:02.034818+00:00",
   "news:https://therecord.media/russia-pharmacies-cyberattack-outage": "2026-12-22T17:29:49.421787+00:00",
@@ -2972,7 +2987,9 @@
   "news:https://therecord.media/securitalia-italy-security-company-fined-tracking-workers": "2026-12-01T20:37:57.540963+00:00",
   "news:https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump": "2026-12-20T17:38:20.697466+00:00",
   "news:https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed": "2026-12-21T21:45:45.592103+00:00",
+  "news:https://therecord.media/singapore-cyberattacks-hiv-ai": "2026-12-30T22:57:27.520603+00:00",
   "news:https://therecord.media/slovakia-cyberattack-government-office": "2026-12-30T17:35:47.367980+00:00",
+  "news:https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement": "2026-12-30T22:57:27.520603+00:00",
   "news:https://therecord.media/social-security-cuts-links-to-state-systems-unemployment": "2026-12-15T10:14:52.997042+00:00",
   "news:https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack": "2026-12-08T16:29:58.020788+00:00",
   "news:https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits": "2026-12-24T15:57:30.247598+00:00",
@@ -3186,6 +3203,7 @@
   "news:https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/": "2026-12-11T10:56:10.337846+00:00",
   "news:https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/": "2026-12-02T22:22:57.022065+00:00",
   "news:https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/": "2026-12-07T15:56:58.264255+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/": "2026-12-30T22:57:27.520603+00:00",
   "news:https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/": "2026-12-15T10:14:52.997042+00:00",
   "news:https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/": "2026-12-21T21:45:45.592103+00:00",
   "news:https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": "2026-12-04T18:30:01.012506+00:00",

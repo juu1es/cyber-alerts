@@ -1886,33 +1886,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-28T05:57:37.229454+00:00",
-   "tokens": [
-    "9.4",
-    "critical",
-    "cve-2026-160690",
-    "github"
-   ]
-  },
-  {
-   "at": "2026-12-28T05:57:37.229454+00:00",
-   "tokens": [
-    "9.5",
-    "critical",
-    "cve-2026-160691",
-    "github"
-   ]
-  },
-  {
-   "at": "2026-12-28T05:57:37.229454+00:00",
-   "tokens": [
-    "9.0",
-    "critical",
-    "cve-2026-160692",
-    "github"
-   ]
-  },
-  {
    "at": "2026-12-28T16:17:51.941483+00:00",
    "tokens": [
     "asks",
@@ -2483,6 +2456,33 @@
     "cve-2026-162900",
     "github"
    ]
+  },
+  {
+   "at": "2026-12-31T11:35:48.049077+00:00",
+   "tokens": [
+    "100k",
+    "anthropic",
+    "backdoor",
+    "cyberattack",
+    "foil",
+    "hack",
+    "linux",
+    "news",
+    "other",
+    "starlink"
+   ]
+  },
+  {
+   "at": "2026-12-31T11:35:48.049077+00:00",
+   "tokens": [
+    "attack",
+    "customer",
+    "data",
+    "engineering",
+    "exfiltrated",
+    "social",
+    "zoho"
+   ]
   }
  ],
  "sent": {
@@ -2655,6 +2655,7 @@
   "news:https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html": "2026-12-31T03:36:18.789067+00:00",
   "news:https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html": "2026-12-17T16:00:11.697712+00:00",
   "news:https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html": "2026-12-04T18:30:01.012506+00:00",
+  "news:https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html": "2026-12-31T11:35:48.049077+00:00",
   "news:https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": "2026-12-22T17:29:49.421787+00:00",
   "news:https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html": "2026-12-09T14:47:42.401328+00:00",
   "news:https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html": "2026-12-29T22:09:30.295320+00:00",
@@ -2679,6 +2680,7 @@
   "news:https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": "2026-12-13T08:10:57.575700+00:00",
   "news:https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": "2026-12-18T10:06:09.808950+00:00",
   "news:https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html": "2026-12-30T09:57:24.989852+00:00",
+  "news:https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html": "2026-12-31T11:35:48.049077+00:00",
   "news:https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html": "2026-12-16T15:41:09.263336+00:00",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": "2026-12-05T09:24:00.751064+00:00",
   "news:https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html": "2026-12-29T15:59:22.672518+00:00",
@@ -2731,6 +2733,7 @@
   "news:https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": "2026-12-19T10:20:41.463563+00:00",
   "news:https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": "2026-12-02T22:22:57.022065+00:00",
   "news:https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html": "2026-12-08T16:29:58.020788+00:00",
+  "news:https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html": "2026-12-31T11:35:48.049077+00:00",
   "news:https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": "2026-12-01T20:37:57.540963+00:00",
   "news:https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": "2026-12-25T08:00:41.462452+00:00",
   "news:https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": "2026-12-23T16:44:32.074476+00:00",
@@ -2921,6 +2924,7 @@
   "news:https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": "2026-12-12T04:04:50.326346+00:00",
   "news:https://therecord.media/doordash-data-breach-used-ai-tools": "2026-12-04T18:30:01.012506+00:00",
   "news:https://therecord.media/ec-says-meta-likely-broke-law-scam-ads": "2026-12-04T09:48:16.646790+00:00",
+  "news:https://therecord.media/european-banks-shut-online-services-amid-ai-fears": "2026-12-31T11:35:48.049077+00:00",
   "news:https://therecord.media/eurostar-cyberattack-europe-trains": "2026-12-21T13:18:43.748340+00:00",
   "news:https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front": "2026-12-18T16:13:54.174676+00:00",
   "news:https://therecord.media/fidelity-uk-investment-platform-data-breach": "2026-12-23T21:39:16.978338+00:00",
@@ -3239,6 +3243,7 @@
   "news:https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": "2026-12-22T17:29:49.421787+00:00",
   "news:https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": "2026-12-22T17:29:49.421787+00:00",
   "news:https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": "2026-12-04T18:30:01.012506+00:00",
+  "news:https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/": "2026-12-31T11:35:48.049077+00:00",
   "news:https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": "2026-12-27T20:08:51.773567+00:00",
   "news:https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": "2026-12-23T16:44:32.074476+00:00",
   "news:https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/": "2026-12-23T21:39:16.978338+00:00",
@@ -3526,6 +3531,10 @@
   "news:https://www.securityweek.com/?p=51779": "2026-12-30T09:57:24.989852+00:00",
   "news:https://www.securityweek.com/?p=51782": "2026-12-30T09:57:24.989852+00:00",
   "news:https://www.securityweek.com/?p=51785": "2026-12-30T17:35:47.367980+00:00",
+  "news:https://www.securityweek.com/?p=51790": "2026-12-31T11:35:48.049077+00:00",
+  "news:https://www.securityweek.com/?p=51793": "2026-12-31T11:35:48.049077+00:00",
+  "news:https://www.securityweek.com/?p=51796": "2026-12-31T11:35:48.049077+00:00",
+  "news:https://www.securityweek.com/?p=51799": "2026-12-31T11:35:48.049077+00:00",
   "nvd:CVE-2026-100051": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-100100": "2026-12-01T20:37:57.540963+00:00",
   "nvd:CVE-2026-105479": "2026-12-04T09:48:16.646790+00:00",

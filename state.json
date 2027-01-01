@@ -1887,109 +1887,6 @@
  ],
  "recent_titles": [
   {
-   "at": "2026-12-29T00:41:40.698786+00:00",
-   "tokens": [
-    "actively",
-    "applianc",
-    "cve-2026-152654",
-    "exploited",
-    "sma1000",
-    "sonicwall"
-   ]
-  },
-  {
-   "at": "2026-12-29T00:41:40.698786+00:00",
-   "tokens": [
-    "actively",
-    "apart",
-    "cve-2026-139968",
-    "exploited",
-    "movable",
-    "six",
-    "type"
-   ]
-  },
-  {
-   "at": "2026-12-29T00:41:40.698786+00:00",
-   "tokens": [
-    "actively",
-    "cve-2026-155261",
-    "emulator",
-    "exploited",
-    "rocket",
-    "software",
-    "terminal"
-   ]
-  },
-  {
-   "at": "2026-12-29T00:41:40.698786+00:00",
-   "tokens": [
-    "attack",
-    "halopsa",
-    "offline",
-    "self-hosted",
-    "urg",
-    "user",
-    "zero-day"
-   ]
-  },
-  {
-   "at": "2026-12-29T00:41:40.698786+00:00",
-   "tokens": [
-    "0-day",
-    "breach",
-    "coinbase",
-    "hack",
-    "halo2shell",
-    "iphone",
-    "model",
-    "recap",
-    "uncensored",
-    "w3c"
-   ]
-  },
-  {
-   "at": "2026-12-29T00:41:40.698786+00:00",
-   "tokens": [
-    "crybound",
-    "cryraster",
-    "hid",
-    "installer",
-    "logo",
-    "npm",
-    "package",
-    "rat",
-    "svg",
-    "window"
-   ]
-  },
-  {
-   "at": "2026-12-29T00:41:40.698786+00:00",
-   "tokens": [
-    "breach",
-    "japan",
-    "number",
-    "online",
-    "portal",
-    "servic",
-    "some",
-    "suspend"
-   ]
-  },
-  {
-   "at": "2026-12-29T00:41:40.698786+00:00",
-   "tokens": [
-    "adalflow",
-    "backdoor",
-    "hacker",
-    "pypi",
-    "releas",
-    "stealer",
-    "survive",
-    "uninstallation"
-   ]
-  },
-  {
    "at": "2026-12-29T07:43:12.371788+00:00",
    "tokens": [
     "android",
@@ -2452,6 +2349,53 @@
     "window",
     "winter"
    ]
+  },
+  {
+   "at": "2027-01-01T07:25:35.738771+00:00",
+   "tokens": [
+    "admin",
+    "app",
+    "breach",
+    "confirm",
+    "console",
+    "entra",
+    "foxit",
+    "microsoft",
+    "revoke",
+    "secret",
+    "urg",
+    "user"
+   ]
+  },
+  {
+   "at": "2027-01-01T07:25:35.738771+00:00",
+   "tokens": [
+    "ai-run",
+    "breach",
+    "data",
+    "fbi",
+    "fix",
+    "openssh",
+    "ransomware",
+    "record",
+    "stori",
+    "threatsday"
+   ]
+  },
+  {
+   "at": "2027-01-01T07:25:35.738771+00:00",
+   "tokens": [
+    "acces",
+    "api",
+    "breach",
+    "compromised",
+    "customer",
+    "expos",
+    "keys",
+    "record",
+    "token",
+    "zapier"
+   ]
   }
  ],
  "sent": {
@@ -2846,6 +2790,10 @@
   "news:https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html": "2026-12-21T13:18:43.748340+00:00",
   "news:https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": "2026-12-31T19:01:01.216245+00:00",
   "news:https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": "2026-12-31T03:36:18.789067+00:00",
+  "news:https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": "2027-01-01T07:25:35.738771+00:00",
+  "news:https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": "2027-01-01T07:25:35.738771+00:00",
+  "news:https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": "2027-01-01T07:25:35.738771+00:00",
+  "news:https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": "2027-01-01T07:25:35.738771+00:00",
   "news:https://therecord.media/accenture-foxconn-ransomware-cyber": "2026-12-02T22:22:57.022065+00:00",
   "news:https://therecord.media/agco-agriculture-company-ptx-hacked": "2026-12-08T16:29:58.020788+00:00",
   "news:https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": "2026-12-30T17:35:47.367980+00:00",
